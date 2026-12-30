@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "description": "Community plugins for Harmony-NG built by Meir Miyara.",
+  "last_updated": "2026-12-30",
+  "plugins": [],
+  "categories": [
+    { "id": "projector", "name": "Projectors", "description": "Network-controlled projectors" },
+    { "id": "av-receiver", "name": "AV Receivers", "description": "Audio and video receivers and processors" },
+    { "id": "media-player", "name": "Media Players", "description": "Streamers, speakers and media servers" },
+    { "id": "tv", "name": "TVs", "description": "Smart TVs and set-top boxes" },
+    { "id": "gaming", "name": "Game Consoles", "description": "Game consoles" },
+    { "id": "smart-home", "name": "Smart Home", "description": "Lighting, climate and other home devices" }
+  ],
+  "developers": [
+    {
+      "name": "Meir Miyara",
+      "homepage": "https://github.com/mase1981",
+      "sponsorship_links": {
+        "github": "mase1981",
+        "buy_me_a_coffee": "meirmiyara"
+      }
+    }
+  ]
+}
