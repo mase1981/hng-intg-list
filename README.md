@@ -12,7 +12,7 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 
 | Plugin | Controls | Repository |
 |--------|----------|------------|
-| _First releases are on the way._ | | |
+| [Epson Projector](https://github.com/mase1981/hng-intg-epson) | Epson projectors over PJLink, ESC/VP.net and Web Control: power, inputs, AV mute, colour mode, Wake-on-LAN, live state | [hng-intg-epson](https://github.com/mase1981/hng-intg-epson) |
 
 ## Files
 

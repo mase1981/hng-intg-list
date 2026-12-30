@@ -1,5 +1,120 @@
 {
   "repo_name": "Meir Miyara Harmony-NG Plugins",
   "repo_version": "1.0.0",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "epson-projector",
+      "name": "Epson Projector",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "Control Epson projectors over the network (PJLink, ESC/VP.net, Web Control): power, inputs, AV mute, colour mode and Wake-on-LAN, with live power, input, mute and colour-mode state.",
+      "homepage": "https://github.com/mase1981/hng-intg-epson",
+      "download_url": "https://github.com/mase1981/hng-intg-epson/releases/download/v0.1.0/epson-projector-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "c1dd2b395c84ee890e6a579803255f26a5452df31114d8ccc9f1450a7fb558f5",
+      "platform": "v4-time64",
+      "unpacked_bytes": 86131,
+      "requires_libs": [
+        "libbearssl.so.0"
+      ],
+      "device_definition": {
+        "device_type": "projector",
+        "display_name": "Epson Projector",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "projector.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default of the protocol)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "protocol",
+            "label": "Protocol (auto, pjlink, escvpnet or webcontrol)",
+            "type": "string",
+            "default": "auto"
+          },
+          {
+            "key": "pjlink_password",
+            "label": "PJLink password (if set on the projector)",
+            "type": "password"
+          },
+          {
+            "key": "web_password",
+            "label": "Web Control password (if set on the projector)",
+            "type": "password"
+          },
+          {
+            "key": "mac",
+            "label": "MAC address (Wake-on-LAN from deep standby)",
+            "type": "string",
+            "placeholder": "AA:BB:CC:DD:EE:FF"
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:epson-projector:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:epson-projector:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:epson-projector:PowerToggle"
+          },
+          {
+            "name": "InputHdmi1",
+            "keyCode": "PLUGIN:epson-projector:InputHdmi1"
+          },
+          {
+            "name": "InputHdmi2",
+            "keyCode": "PLUGIN:epson-projector:InputHdmi2"
+          },
+          {
+            "name": "AvMuteOn",
+            "keyCode": "PLUGIN:epson-projector:AvMuteOn"
+          },
+          {
+            "name": "AvMuteOff",
+            "keyCode": "PLUGIN:epson-projector:AvMuteOff"
+          },
+          {
+            "name": "AvMuteToggle",
+            "keyCode": "PLUGIN:epson-projector:AvMuteToggle"
+          },
+          {
+            "name": "ColorMode",
+            "keyCode": "PLUGIN:epson-projector:ColorMode",
+            "kind": "select",
+            "stateField": "mode",
+            "options": [
+              "Auto",
+              "Natural",
+              "Cinema",
+              "Theatre",
+              "Theatre Black 1",
+              "Theatre Black 2",
+              "Bright Cinema",
+              "Dynamic",
+              "Vivid",
+              "Game",
+              "Photo",
+              "Presentation",
+              "THX",
+              "Digital Cinema",
+              "Stage",
+              "B&W Cinema"
+            ]
+          }
+        ]
+      }
+    }
+  ]
 }

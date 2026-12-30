@@ -2,7 +2,20 @@
   "version": "1.0.0",
   "description": "Community plugins for Harmony-NG built by Meir Miyara.",
   "last_updated": "2026-12-30",
-  "plugins": [],
+  "plugins": [
+    {
+      "id": "epson-projector",
+      "name": "Epson Projector",
+      "description": "Control Epson projectors over PJLink, ESC/VP.net and Web Control: power, inputs, AV mute, colour mode and Wake-on-LAN, with live state.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-epson",
+      "categories": ["projector"],
+      "plugin_id": "epson-projector",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
+    }
+  ],
   "categories": [
     { "id": "projector", "name": "Projectors", "description": "Network-controlled projectors" },
     { "id": "av-receiver", "name": "AV Receivers", "description": "Audio and video receivers and processors" },
