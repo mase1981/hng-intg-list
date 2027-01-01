@@ -13,6 +13,7 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 | Plugin | Controls | Repository |
 |--------|----------|------------|
 | [Epson Projector](https://github.com/mase1981/hng-intg-epson) | Epson projectors over PJLink, ESC/VP.net and Web Control: power, inputs, AV mute, Wake-on-LAN, live state | [hng-intg-epson](https://github.com/mase1981/hng-intg-epson) |
+| [HDFury VRRooM](https://github.com/mase1981/hng-intg-hdfury) | HDFury VRRooM over its network port: inputs, EDID, HDCP, eARC, CEC, HDR and display settings, live input, signal and audio mode | [hng-intg-hdfury](https://github.com/mase1981/hng-intg-hdfury) |
 
 ## Files
 
@@ -25,4 +26,4 @@ MIT License, see the LICENSE file.
 
 ## Disclaimer
 
-This is an independent community project. It is not affiliated with, endorsed or sponsored by the Harmony-NG project, Logitech, Epson or any other vendor. Product names and trademarks belong to their owners and are used only to identify the devices a plugin works with. Each plugin is built from public documentation and contains no vendor code or logos.
+This is an independent community project. It is not affiliated with, endorsed or sponsored by the Harmony-NG project, Logitech, Epson, HDFury or any other vendor. Product names and trademarks belong to their owners and are used only to identify the devices a plugin works with. Each plugin is built from public documentation and contains no vendor code or logos.

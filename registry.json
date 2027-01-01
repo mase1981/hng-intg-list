@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "description": "Community plugins for Harmony-NG built by Meir Miyara.",
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-01",
   "plugins": [
     {
       "id": "epson-projector",
@@ -11,6 +11,18 @@
       "repository": "https://github.com/mase1981/hng-intg-epson",
       "categories": ["projector"],
       "plugin_id": "epson-projector",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "hdfury",
+      "name": "HDFury",
+      "description": "Control the HDFury VRRooM over the network: inputs, EDID, HDCP, eARC, CEC, HDR and display settings, with live input, signal and audio mode.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-hdfury",
+      "categories": ["av-receiver"],
+      "plugin_id": "hdfury",
       "official": false,
       "custom": true,
       "min_harmony_version": "4.1.0"
