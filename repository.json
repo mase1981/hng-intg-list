@@ -532,6 +532,207 @@
           }
         ]
       }
+    },
+    {
+      "id": "lyrion",
+      "name": "Player for LMS",
+      "version": "0.1.3",
+      "min_harmony_version": "4.0.0",
+      "author": "Meir Miyara",
+      "description": "Control a player of Lyrion Music Server (LMS, Squeezebox): play, pause, stop, skip, seek, shuffle and repeat. Reports what it plays to the Hub: state, title, artist, album and time.",
+      "homepage": "https://github.com/mase1981/hng-intg-lmserver",
+      "download_url": "https://github.com/mase1981/hng-intg-lmserver/releases/download/v0.1.3/lyrion-v0.1.3-plugin-v4-time64.tar.gz",
+      "sha256": "5457820278a4cbcb2e78a0fc8a810d41df12d193141c98f239c903b1254da0e4",
+      "platform": "v4-time64",
+      "unpacked_bytes": 110615,
+      "device_definition": {
+        "device_type": "lyrion",
+        "display_name": "LMS Player",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "Server address",
+            "type": "string",
+            "placeholder": "192.168.1.20"
+          },
+          {
+            "key": "port",
+            "label": "Port",
+            "type": "number",
+            "default": 9000
+          },
+          {
+            "key": "player",
+            "label": "Player, by its name in Lyrion (Connect lists them)",
+            "type": "string",
+            "placeholder": "Living Room"
+          },
+          {
+            "key": "seek_step",
+            "label": "Seconds per seek (arrows, held Rewind / Fast Forward)",
+            "type": "number",
+            "default": 10
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PlayPause",
+            "keyCode": "PLUGIN:lyrion:PlayPause"
+          },
+          {
+            "name": "Play",
+            "keyCode": "PLUGIN:lyrion:Play"
+          },
+          {
+            "name": "Pause",
+            "keyCode": "PLUGIN:lyrion:Pause"
+          },
+          {
+            "name": "Stop",
+            "keyCode": "PLUGIN:lyrion:Stop"
+          },
+          {
+            "name": "Next",
+            "keyCode": "PLUGIN:lyrion:Next"
+          },
+          {
+            "name": "Previous",
+            "keyCode": "PLUGIN:lyrion:Previous"
+          },
+          {
+            "name": "SeekBack",
+            "keyCode": "PLUGIN:lyrion:SeekBack"
+          },
+          {
+            "name": "SeekForward",
+            "keyCode": "PLUGIN:lyrion:SeekForward"
+          },
+          {
+            "name": "Rewind",
+            "keyCode": "PLUGIN:lyrion:Rewind"
+          },
+          {
+            "name": "FastForward",
+            "keyCode": "PLUGIN:lyrion:FastForward"
+          },
+          {
+            "name": "ShuffleToggle",
+            "keyCode": "PLUGIN:lyrion:ShuffleToggle"
+          },
+          {
+            "name": "RepeatToggle",
+            "keyCode": "PLUGIN:lyrion:RepeatToggle"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:lyrion:PowerOff"
+          }
+        ]
+      }
+    },
+    {
+      "id": "roon",
+      "name": "Player for Roon",
+      "version": "0.3.3",
+      "min_harmony_version": "4.0.0",
+      "author": "Meir Miyara",
+      "description": "Control a Roon zone over the Roon API: play, pause, stop, skip, seek, shuffle, repeat and Roon Radio. Reports what the zone plays to the Hub: state, title, artist, album and time.",
+      "homepage": "https://github.com/mase1981/hng-intg-roon",
+      "download_url": "https://github.com/mase1981/hng-intg-roon/releases/download/v0.3.3/roon-v0.3.3-plugin-v4-time64.tar.gz",
+      "sha256": "c574050daad31b0f46a402f7be2a6a694c55f6266da838758ccc0fb3b00a67b3",
+      "platform": "v4-time64",
+      "unpacked_bytes": 98520,
+      "requires_libs": [
+        "libbearssl.so.0"
+      ],
+      "device_definition": {
+        "device_type": "roon",
+        "display_name": "Roon Zone",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "Roon Server address",
+            "type": "string",
+            "placeholder": "192.168.1.20"
+          },
+          {
+            "key": "port",
+            "label": "Port",
+            "type": "number",
+            "default": 9330
+          },
+          {
+            "key": "zone",
+            "label": "Zone, by its name in Roon (Connect lists them)",
+            "type": "string",
+            "placeholder": "Living Room"
+          },
+          {
+            "key": "seek_step",
+            "label": "Seconds per seek (arrows, held Rewind / Fast Forward)",
+            "type": "number",
+            "default": 10
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PlayPause",
+            "keyCode": "PLUGIN:roon:PlayPause"
+          },
+          {
+            "name": "Play",
+            "keyCode": "PLUGIN:roon:Play"
+          },
+          {
+            "name": "Pause",
+            "keyCode": "PLUGIN:roon:Pause"
+          },
+          {
+            "name": "Stop",
+            "keyCode": "PLUGIN:roon:Stop"
+          },
+          {
+            "name": "Next",
+            "keyCode": "PLUGIN:roon:Next"
+          },
+          {
+            "name": "Previous",
+            "keyCode": "PLUGIN:roon:Previous"
+          },
+          {
+            "name": "SeekBack",
+            "keyCode": "PLUGIN:roon:SeekBack"
+          },
+          {
+            "name": "SeekForward",
+            "keyCode": "PLUGIN:roon:SeekForward"
+          },
+          {
+            "name": "Rewind",
+            "keyCode": "PLUGIN:roon:Rewind"
+          },
+          {
+            "name": "FastForward",
+            "keyCode": "PLUGIN:roon:FastForward"
+          },
+          {
+            "name": "ShuffleToggle",
+            "keyCode": "PLUGIN:roon:ShuffleToggle"
+          },
+          {
+            "name": "RepeatToggle",
+            "keyCode": "PLUGIN:roon:RepeatToggle"
+          },
+          {
+            "name": "RadioToggle",
+            "keyCode": "PLUGIN:roon:RadioToggle"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:roon:PowerOff"
+          }
+        ]
+      }
     }
   ]
 }

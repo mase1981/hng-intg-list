@@ -16,6 +16,8 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 | [HDFury VRRooM](https://github.com/mase1981/hng-intg-hdfury) | HDFury VRRooM over its network port: inputs, EDID, HDCP, eARC, CEC, HDR and display settings, live input, signal and audio mode | [hng-intg-hdfury](https://github.com/mase1981/hng-intg-hdfury) |
 | [Eversolo](https://github.com/mase1981/hng-intg-eversolo) | Eversolo streamers over their local HTTP API: power on and off, transport, volume keys, mute, inputs, screen and navigation keys, live state and the song | [hng-intg-eversolo](https://github.com/mase1981/hng-intg-eversolo) |
 | [Weather](https://github.com/mase1981/hng-intg-weather) | The weather of a town from Open-Meteo for the Weather app on the touchscreen remotes: now, the next 6 hours and 5 days | [hng-intg-weather](https://github.com/mase1981/hng-intg-weather) |
+| [Player for LMS](https://github.com/mase1981/hng-intg-lmserver) | A player of Lyrion Music Server: transport, seek, shuffle, repeat, and the song, on the Hub | [hng-intg-lmserver](https://github.com/mase1981/hng-intg-lmserver) |
+| [Player for Roon](https://github.com/mase1981/hng-intg-roon) | A Roon zone: transport, seek, shuffle, repeat, Roon Radio, and the song, on the Hub | [hng-intg-roon](https://github.com/mase1981/hng-intg-roon) |
 
 ## Files
 

@@ -50,6 +50,30 @@
       "official": false,
       "custom": true,
       "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "lyrion",
+      "name": "Player for LMS",
+      "description": "Control a player of Lyrion Music Server (LMS): transport, seek, shuffle, repeat, and the song reported to the Hub.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-lmserver",
+      "categories": ["media-player"],
+      "plugin_id": "lyrion",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.0.0"
+    },
+    {
+      "id": "roon",
+      "name": "Player for Roon",
+      "description": "Control a Roon zone: transport, seek, shuffle, repeat, Roon Radio, and the song reported to the Hub.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-roon",
+      "categories": ["media-player"],
+      "plugin_id": "roon",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.0.0"
     }
   ],
   "categories": [
