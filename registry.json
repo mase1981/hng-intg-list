@@ -6,7 +6,7 @@
     {
       "id": "epson-projector",
       "name": "Epson Projector",
-      "description": "Control Epson projectors over PJLink, ESC/VP.net and Web Control: power, inputs, AV mute, colour mode and Wake-on-LAN, with live state.",
+      "description": "Control Epson projectors over PJLink, ESC/VP.net and Web Control: power, inputs, AV mute and Wake-on-LAN, with live state.",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/hng-intg-epson",
       "categories": ["projector"],
