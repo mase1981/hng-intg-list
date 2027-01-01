@@ -39,3 +39,8 @@ The plugin is written from publicly available documentation and from the author'
 The software is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose and non-infringement. Use it at your own risk. The author accepts no responsibility or liability for any damage, data loss, malfunction, loss of warranty or service, or any other consequence of using it, including damage to your devices or network. Controlling a device this way may be outside what its manufacturer supports or warrants; you are responsible for following the manufacturer's terms.
 
 If you hold rights in something used here and want it changed or removed, open an issue and it will be handled promptly.
+
+## Support & Community
+
+- **GitHub Issues**: [Report bugs and request features](https://github.com/mase1981/hng-intg-list/issues)
+- **Developer**: [Meir Miyara](https://www.linkedin.com/in/meirmiyara)
