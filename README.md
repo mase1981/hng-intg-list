@@ -14,6 +14,8 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 |--------|----------|------------|
 | [Epson Projector](https://github.com/mase1981/hng-intg-epson) | Epson projectors over PJLink, ESC/VP.net and Web Control: power, inputs, AV mute, Wake-on-LAN, live state | [hng-intg-epson](https://github.com/mase1981/hng-intg-epson) |
 | [HDFury VRRooM](https://github.com/mase1981/hng-intg-hdfury) | HDFury VRRooM over its network port: inputs, EDID, HDCP, eARC, CEC, HDR and display settings, live input, signal and audio mode | [hng-intg-hdfury](https://github.com/mase1981/hng-intg-hdfury) |
+| [Eversolo](https://github.com/mase1981/hng-intg-eversolo) | Eversolo streamers over their local HTTP API: power on and off, transport, volume keys, mute, inputs, screen and navigation keys, live state and the song | [hng-intg-eversolo](https://github.com/mase1981/hng-intg-eversolo) |
+| [Weather](https://github.com/mase1981/hng-intg-weather) | The weather of a town from Open-Meteo for the Weather app on the touchscreen remotes: now, the next 6 hours and 5 days | [hng-intg-weather](https://github.com/mase1981/hng-intg-weather) |
 
 ## Files
 
@@ -26,4 +28,12 @@ MIT License, see the LICENSE file.
 
 ## Disclaimer
 
-This is an independent community project. It is not affiliated with, endorsed or sponsored by the Harmony-NG project, Logitech, Epson, HDFury or any other vendor. Product names and trademarks belong to their owners and are used only to identify the devices a plugin works with. Each plugin is built from public documentation and contains no vendor code or logos.
+This is an independent community project. It is not affiliated with, endorsed, sponsored or approved by the vendors of the devices a plugin controls, Logitech, the Harmony-NG project or any other company or person named here.
+
+The author does not own, and claims no rights in, the products, software, firmware, protocols or APIs of the vendors of the devices a plugin controls that plugins talk to. All product names, logos and trademarks, and all rights in the products and their interfaces, belong to their respective owners and are reserved to them. Names are used only to identify the devices the plugin works with.
+
+The plugin is written from publicly available documentation and from the author's own integrations. Where it was tested on a real device, the README says which device and what was sent. It contains no vendor code, firmware, assets or confidential information, and it ships no credentials, keys or tokens: users bring their own.
+
+The software is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose and non-infringement. Use it at your own risk. The author accepts no responsibility or liability for any damage, data loss, malfunction, loss of warranty or service, or any other consequence of using it, including damage to your devices or network. Controlling a device this way may be outside what its manufacturer supports or warrants; you are responsible for following the manufacturer's terms.
+
+If you hold rights in something used here and want it changed or removed, open an issue and it will be handled promptly.

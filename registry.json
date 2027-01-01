@@ -26,6 +26,30 @@
       "official": false,
       "custom": true,
       "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "eversolo",
+      "name": "Eversolo",
+      "description": "Control Eversolo streamers over their local HTTP API: power, transport, volume keys, mute, inputs, screen and navigation keys, with live state and the song.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-eversolo",
+      "categories": ["media-player"],
+      "plugin_id": "eversolo",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.0.0"
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "description": "The weather of a town from Open-Meteo for the Weather app on the touchscreen remotes: now, the next 6 hours and the next 5 days.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-weather",
+      "categories": ["smart-home"],
+      "plugin_id": "weather",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
     }
   ],
   "categories": [

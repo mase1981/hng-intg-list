@@ -302,6 +302,236 @@
           }
         ]
       }
+    },
+    {
+      "id": "eversolo",
+      "name": "Eversolo",
+      "version": "0.1.2",
+      "min_harmony_version": "4.0.0",
+      "author": "Meir Miyara",
+      "description": "Eversolo streamers (written for DMP-A6, DMP-A8 Gen 2 and DMP-A10) over their local HTTP API: Wake-on-LAN and power off, play, pause, skip, volume keys that go on while held, mute, inputs, screen on and off, navigation keys, and the device's state (playing, volume, mute, input, and the song of its own player).",
+      "homepage": "https://github.com/mase1981/hng-intg-eversolo",
+      "download_url": "https://github.com/mase1981/hng-intg-eversolo/releases/download/v0.1.2/eversolo-v0.1.2-plugin-v4-time64.tar.gz",
+      "sha256": "bb32ea85af3ec617cb592f1f3ed2f2a01022438f078ccfc3e96af1aeb256e1f2",
+      "platform": "v4-time64",
+      "unpacked_bytes": 50865,
+      "device_definition": {
+        "device_type": "eversolo",
+        "display_name": "Eversolo Streamer",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address",
+            "type": "string",
+            "placeholder": "192.168.1.60"
+          },
+          {
+            "key": "mac",
+            "label": "MAC Address for PowerOn (Check fills it in)",
+            "type": "string",
+            "placeholder": "AA:BB:CC:DD:EE:FF"
+          },
+          {
+            "key": "max_volume",
+            "label": "Maximum volume in % for the volume up key (100: no limit)",
+            "type": "number",
+            "default": 100
+          },
+          {
+            "key": "port",
+            "label": "Port",
+            "type": "number",
+            "default": 9529
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:eversolo:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:eversolo:PowerOff"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:eversolo:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:eversolo:VolumeDown"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:eversolo:MuteToggle"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:eversolo:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:eversolo:MuteOff"
+          },
+          {
+            "name": "PlayPause",
+            "keyCode": "PLUGIN:eversolo:PlayPause"
+          },
+          {
+            "name": "Play",
+            "keyCode": "PLUGIN:eversolo:Play"
+          },
+          {
+            "name": "Pause",
+            "keyCode": "PLUGIN:eversolo:Pause"
+          },
+          {
+            "name": "Next",
+            "keyCode": "PLUGIN:eversolo:Next"
+          },
+          {
+            "name": "Previous",
+            "keyCode": "PLUGIN:eversolo:Previous"
+          },
+          {
+            "name": "InputInternal",
+            "keyCode": "PLUGIN:eversolo:InputInternal"
+          },
+          {
+            "name": "InputBluetooth",
+            "keyCode": "PLUGIN:eversolo:InputBluetooth"
+          },
+          {
+            "name": "InputUsb",
+            "keyCode": "PLUGIN:eversolo:InputUsb"
+          },
+          {
+            "name": "InputOptical",
+            "keyCode": "PLUGIN:eversolo:InputOptical"
+          },
+          {
+            "name": "InputCoax",
+            "keyCode": "PLUGIN:eversolo:InputCoax"
+          },
+          {
+            "name": "InputArc",
+            "keyCode": "PLUGIN:eversolo:InputArc"
+          },
+          {
+            "name": "ScreenOn",
+            "keyCode": "PLUGIN:eversolo:ScreenOn"
+          },
+          {
+            "name": "ScreenOff",
+            "keyCode": "PLUGIN:eversolo:ScreenOff"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "InputOptical2",
+            "keyCode": "PLUGIN:eversolo:InputOptical2"
+          },
+          {
+            "name": "InputCoax2",
+            "keyCode": "PLUGIN:eversolo:InputCoax2"
+          },
+          {
+            "name": "InputRca",
+            "keyCode": "PLUGIN:eversolo:InputRca"
+          },
+          {
+            "name": "InputRca2",
+            "keyCode": "PLUGIN:eversolo:InputRca2"
+          },
+          {
+            "name": "InputXlr",
+            "keyCode": "PLUGIN:eversolo:InputXlr"
+          },
+          {
+            "name": "DirectionUp",
+            "keyCode": "PLUGIN:eversolo:DirectionUp"
+          },
+          {
+            "name": "DirectionDown",
+            "keyCode": "PLUGIN:eversolo:DirectionDown"
+          },
+          {
+            "name": "DirectionLeft",
+            "keyCode": "PLUGIN:eversolo:DirectionLeft"
+          },
+          {
+            "name": "DirectionRight",
+            "keyCode": "PLUGIN:eversolo:DirectionRight"
+          },
+          {
+            "name": "Select",
+            "keyCode": "PLUGIN:eversolo:Select"
+          },
+          {
+            "name": "Back",
+            "keyCode": "PLUGIN:eversolo:Back"
+          },
+          {
+            "name": "Home",
+            "keyCode": "PLUGIN:eversolo:Home"
+          },
+          {
+            "name": "Menu",
+            "keyCode": "PLUGIN:eversolo:Menu"
+          },
+          {
+            "name": "Info",
+            "keyCode": "PLUGIN:eversolo:Info"
+          },
+          {
+            "name": "Reboot",
+            "keyCode": "PLUGIN:eversolo:Reboot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "version": "1.0.2",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "The weather of a town from Open-Meteo (free, no account), for the Weather app on the touchscreen remotes: now, the next 6 hours and the next 5 days. The Hub sends the town's rounded position to open-meteo.com four times an hour.",
+      "homepage": "https://github.com/mase1981/hng-intg-weather",
+      "download_url": "https://github.com/mase1981/hng-intg-weather/releases/download/v1.0.2/weather-v1.0.2-plugin-v4-time64.tar.gz",
+      "sha256": "f20161629d86d4d377ebd658a8cc9e9cd09f012724399eaa5c0113c996b0cfa8",
+      "platform": "v4-time64",
+      "unpacked_bytes": 39783,
+      "device_definition": {
+        "device_type": "weather",
+        "display_name": "Weather",
+        "config_fields": [
+          {
+            "key": "place",
+            "label": "Town, ZIP code, or latitude,longitude",
+            "type": "string",
+            "placeholder": "Paris, France"
+          },
+          {
+            "key": "label",
+            "label": "Name on the remote (empty: the town)",
+            "type": "string",
+            "placeholder": "Home"
+          },
+          {
+            "key": "celsius",
+            "label": "Celsius and km/h (off: Fahrenheit and mph)",
+            "type": "boolean",
+            "default": false
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "Refresh",
+            "keyCode": "PLUGIN:weather:Refresh"
+          }
+        ]
+      }
     }
   ]
 }
