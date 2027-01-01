@@ -24,6 +24,10 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 - `repository.json` is the catalog the Hub reads: one entry per release with its download address and SHA-256.
 - `registry.json` is the index of plugins, categories and developers.
 
+## Credits
+
+The idea of one community list for integrations comes from [uc-intg-list](https://github.com/JackJPowell/uc-intg-list) by [Jack Powell](https://github.com/JackJPowell), which does this for the Unfolded Circle Remote. Thank you, Jack.
+
 ## License
 
 MIT License, see the LICENSE file.
