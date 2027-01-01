@@ -5,15 +5,15 @@
     {
       "id": "epson-projector",
       "name": "Epson Projector",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "min_harmony_version": "4.1.0",
       "author": "Meir Miyara",
-      "description": "Control Epson projectors over the network (PJLink, ESC/VP.net, Web Control): power, inputs, AV mute, colour mode and Wake-on-LAN, with live power, input, mute and colour-mode state.",
+      "description": "Control Epson projectors over the network (PJLink, ESC/VP.net, Web Control): power, inputs, AV mute and Wake-on-LAN, with live power, input and mute state.",
       "homepage": "https://github.com/mase1981/hng-intg-epson",
-      "download_url": "https://github.com/mase1981/hng-intg-epson/releases/download/v0.1.0/epson-projector-v0.1.0-plugin-v4-time64.tar.gz",
-      "sha256": "c1dd2b395c84ee890e6a579803255f26a5452df31114d8ccc9f1450a7fb558f5",
+      "download_url": "https://github.com/mase1981/hng-intg-epson/releases/download/v0.1.2/epson-projector-v0.1.2-plugin-v4-time64.tar.gz",
+      "sha256": "93ad114b284b162724b2070480cb89032bdf64f23d8f4b574012c47f6d4a8cc3",
       "platform": "v4-time64",
-      "unpacked_bytes": 86131,
+      "unpacked_bytes": 96541,
       "requires_libs": [
         "libbearssl.so.0"
       ],
@@ -88,30 +88,40 @@
           {
             "name": "AvMuteToggle",
             "keyCode": "PLUGIN:epson-projector:AvMuteToggle"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "InputComputer1",
+            "keyCode": "PLUGIN:epson-projector:InputComputer1"
           },
           {
-            "name": "ColorMode",
-            "keyCode": "PLUGIN:epson-projector:ColorMode",
-            "kind": "select",
-            "stateField": "mode",
-            "options": [
-              "Auto",
-              "Natural",
-              "Cinema",
-              "Theatre",
-              "Theatre Black 1",
-              "Theatre Black 2",
-              "Bright Cinema",
-              "Dynamic",
-              "Vivid",
-              "Game",
-              "Photo",
-              "Presentation",
-              "THX",
-              "Digital Cinema",
-              "Stage",
-              "B&W Cinema"
-            ]
+            "name": "InputComputer2",
+            "keyCode": "PLUGIN:epson-projector:InputComputer2"
+          },
+          {
+            "name": "InputVideo",
+            "keyCode": "PLUGIN:epson-projector:InputVideo"
+          },
+          {
+            "name": "InputUsb",
+            "keyCode": "PLUGIN:epson-projector:InputUsb"
+          },
+          {
+            "name": "InputLan",
+            "keyCode": "PLUGIN:epson-projector:InputLan"
+          },
+          {
+            "name": "InputScreenMirroring",
+            "keyCode": "PLUGIN:epson-projector:InputScreenMirroring"
+          },
+          {
+            "name": "InputHdbaset",
+            "keyCode": "PLUGIN:epson-projector:InputHdbaset"
+          },
+          {
+            "name": "InputSVideo",
+            "keyCode": "PLUGIN:epson-projector:InputSVideo"
           }
         ]
       }
