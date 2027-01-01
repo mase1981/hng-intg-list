@@ -5,15 +5,15 @@
     {
       "id": "epson-projector",
       "name": "Epson Projector",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "min_harmony_version": "4.1.0",
       "author": "Meir Miyara",
       "description": "Control Epson projectors over the network (PJLink, ESC/VP.net, Web Control): power, inputs, AV mute and Wake-on-LAN, with live power, input and mute state.",
       "homepage": "https://github.com/mase1981/hng-intg-epson",
-      "download_url": "https://github.com/mase1981/hng-intg-epson/releases/download/v0.1.2/epson-projector-v0.1.2-plugin-v4-time64.tar.gz",
-      "sha256": "93ad114b284b162724b2070480cb89032bdf64f23d8f4b574012c47f6d4a8cc3",
+      "download_url": "https://github.com/mase1981/hng-intg-epson/releases/download/v0.1.3/epson-projector-v0.1.3-plugin-v4-time64.tar.gz",
+      "sha256": "060209fb7f29eadaa5060d30449e5efcdc6376409078dade6768d3ee8f5051b3",
       "platform": "v4-time64",
-      "unpacked_bytes": 96541,
+      "unpacked_bytes": 68310,
       "requires_libs": [
         "libbearssl.so.0"
       ],
