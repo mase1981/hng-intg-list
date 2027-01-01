@@ -633,13 +633,13 @@
     {
       "id": "roon",
       "name": "Player for Roon",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "min_harmony_version": "4.0.0",
       "author": "Meir Miyara",
       "description": "Control a Roon zone over the Roon API: play, pause, stop, skip, seek, shuffle, repeat and Roon Radio. Reports what the zone plays to the Hub: state, title, artist, album and time.",
       "homepage": "https://github.com/mase1981/hng-intg-roon",
-      "download_url": "https://github.com/mase1981/hng-intg-roon/releases/download/v0.3.3/roon-v0.3.3-plugin-v4-time64.tar.gz",
-      "sha256": "c574050daad31b0f46a402f7be2a6a694c55f6266da838758ccc0fb3b00a67b3",
+      "download_url": "https://github.com/mase1981/hng-intg-roon/releases/download/v0.3.4/roon-v0.3.4-plugin-v4-time64.tar.gz",
+      "sha256": "f7be9fbbba70c1be3ef3250cc776086737373ccb72d7417ba81d36682754a560",
       "platform": "v4-time64",
       "unpacked_bytes": 98520,
       "requires_libs": [
