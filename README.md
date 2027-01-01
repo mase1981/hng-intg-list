@@ -22,3 +22,7 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 ## License
 
 MIT License, see the LICENSE file.
+
+## Disclaimer
+
+This is an independent community project. It is not affiliated with, endorsed or sponsored by the Harmony-NG project, Logitech, Epson or any other vendor. Product names and trademarks belong to their owners and are used only to identify the devices a plugin works with. Each plugin is built from public documentation and contains no vendor code or logos.
