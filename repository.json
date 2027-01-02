@@ -129,15 +129,15 @@
     {
       "id": "hdfury",
       "name": "HDFury",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "min_harmony_version": "4.1.0",
       "author": "Meir Miyara",
       "description": "Control the HDFury VRRooM over the local network.",
       "homepage": "https://github.com/mase1981/hng-intg-hdfury",
-      "download_url": "https://github.com/mase1981/hng-intg-hdfury/releases/download/v0.1.1/hdfury-v0.1.1-plugin-v4-time64.tar.gz",
-      "sha256": "545e6742ac53745d00383b28eb3a8d25ec1e08e4f5445bcf90ae8916e70de0c3",
+      "download_url": "https://github.com/mase1981/hng-intg-hdfury/releases/download/v0.1.2/hdfury-v0.1.2-plugin-v4-time64.tar.gz",
+      "sha256": "88588f41ed024f7d309deaa7230c6af256216010f849294401fba5bca8c6aa2f",
       "platform": "v4-time64",
-      "unpacked_bytes": 69269,
+      "unpacked_bytes": 73135,
       "device_definition": {
         "device_type": "hdfury",
         "display_name": "HDFury",
@@ -207,24 +207,16 @@
             "keyCode": "PLUGIN:hdfury:HDCP14"
           },
           {
-            "name": "EARCForceAutoearc",
-            "keyCode": "PLUGIN:hdfury:EARCForceAutoearc"
+            "name": "EARCForceAuto",
+            "keyCode": "PLUGIN:hdfury:EARCForceAuto"
           },
           {
-            "name": "EARCForceManualearc",
-            "keyCode": "PLUGIN:hdfury:EARCForceManualearc"
+            "name": "EARCForceEarc",
+            "keyCode": "PLUGIN:hdfury:EARCForceEarc"
           },
           {
             "name": "EARCForceHdmi",
             "keyCode": "PLUGIN:hdfury:EARCForceHdmi"
-          },
-          {
-            "name": "EARCForceAutoarc",
-            "keyCode": "PLUGIN:hdfury:EARCForceAutoarc"
-          },
-          {
-            "name": "EARCForceManualarc",
-            "keyCode": "PLUGIN:hdfury:EARCForceManualarc"
           },
           {
             "name": "EDIDAudioStereo",
