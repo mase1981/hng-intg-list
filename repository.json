@@ -733,6 +733,1741 @@
           }
         ]
       }
+    },
+    {
+      "id": "kef",
+      "name": "KEF Wireless Speakers",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "KEF LS50 Wireless and LSX (first generation): power, volume, inputs, playback and DSP settings over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-kef",
+      "download_url": "https://github.com/mase1981/hng-intg-kef/releases/download/v0.1.0/kef-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "f6502673bb1379cb53336bfd9b28688d097e1a63b47cdd36efa6d1f164aa2789",
+      "platform": "v4-time64",
+      "unpacked_bytes": 75628,
+      "device_definition": {
+        "device_type": "kef",
+        "display_name": "KEF Wireless Speakers",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "model",
+            "label": "Model (LSX or LS50)",
+            "type": "string",
+            "placeholder": "LSX"
+          },
+          {
+            "key": "max_volume",
+            "label": "Maximum volume in percent (1-100)",
+            "type": "string",
+            "placeholder": "100"
+          },
+          {
+            "key": "volume_step",
+            "label": "Volume step in percent (1-20)",
+            "type": "string",
+            "placeholder": "5"
+          },
+          {
+            "key": "power_on",
+            "label": "Power on over the network (yes or no)",
+            "type": "string",
+            "placeholder": "yes"
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:kef:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:kef:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:kef:PowerToggle"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:kef:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:kef:VolumeDown"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:kef:MuteToggle"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:kef:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:kef:MuteOff"
+          },
+          {
+            "name": "PlayPause",
+            "keyCode": "PLUGIN:kef:PlayPause"
+          },
+          {
+            "name": "Next",
+            "keyCode": "PLUGIN:kef:Next"
+          },
+          {
+            "name": "Previous",
+            "keyCode": "PLUGIN:kef:Previous"
+          },
+          {
+            "name": "InputWifi",
+            "keyCode": "PLUGIN:kef:InputWifi"
+          },
+          {
+            "name": "InputBluetooth",
+            "keyCode": "PLUGIN:kef:InputBluetooth"
+          },
+          {
+            "name": "InputAux",
+            "keyCode": "PLUGIN:kef:InputAux"
+          },
+          {
+            "name": "InputOptical",
+            "keyCode": "PLUGIN:kef:InputOptical"
+          },
+          {
+            "name": "InputUsb",
+            "keyCode": "PLUGIN:kef:InputUsb"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "StandbyAfter20Minutes",
+            "keyCode": "PLUGIN:kef:StandbyAfter20Minutes"
+          },
+          {
+            "name": "StandbyAfter60Minutes",
+            "keyCode": "PLUGIN:kef:StandbyAfter60Minutes"
+          },
+          {
+            "name": "StandbyNever",
+            "keyCode": "PLUGIN:kef:StandbyNever"
+          },
+          {
+            "name": "OrientationLeftRight",
+            "keyCode": "PLUGIN:kef:OrientationLeftRight"
+          },
+          {
+            "name": "OrientationRightLeft",
+            "keyCode": "PLUGIN:kef:OrientationRightLeft"
+          },
+          {
+            "name": "DeskModeOn",
+            "keyCode": "PLUGIN:kef:DeskModeOn"
+          },
+          {
+            "name": "DeskModeOff",
+            "keyCode": "PLUGIN:kef:DeskModeOff"
+          },
+          {
+            "name": "DeskModeToggle",
+            "keyCode": "PLUGIN:kef:DeskModeToggle"
+          },
+          {
+            "name": "WallModeOn",
+            "keyCode": "PLUGIN:kef:WallModeOn"
+          },
+          {
+            "name": "WallModeOff",
+            "keyCode": "PLUGIN:kef:WallModeOff"
+          },
+          {
+            "name": "WallModeToggle",
+            "keyCode": "PLUGIN:kef:WallModeToggle"
+          },
+          {
+            "name": "PhaseCorrectionOn",
+            "keyCode": "PLUGIN:kef:PhaseCorrectionOn"
+          },
+          {
+            "name": "PhaseCorrectionOff",
+            "keyCode": "PLUGIN:kef:PhaseCorrectionOff"
+          },
+          {
+            "name": "PhaseCorrectionToggle",
+            "keyCode": "PLUGIN:kef:PhaseCorrectionToggle"
+          },
+          {
+            "name": "HighPassModeOn",
+            "keyCode": "PLUGIN:kef:HighPassModeOn"
+          },
+          {
+            "name": "HighPassModeOff",
+            "keyCode": "PLUGIN:kef:HighPassModeOff"
+          },
+          {
+            "name": "HighPassModeToggle",
+            "keyCode": "PLUGIN:kef:HighPassModeToggle"
+          },
+          {
+            "name": "BassExtensionLess",
+            "keyCode": "PLUGIN:kef:BassExtensionLess"
+          },
+          {
+            "name": "BassExtensionStandard",
+            "keyCode": "PLUGIN:kef:BassExtensionStandard"
+          },
+          {
+            "name": "BassExtensionExtra",
+            "keyCode": "PLUGIN:kef:BassExtensionExtra"
+          },
+          {
+            "name": "SubPolarityPositive",
+            "keyCode": "PLUGIN:kef:SubPolarityPositive"
+          },
+          {
+            "name": "SubPolarityNegative",
+            "keyCode": "PLUGIN:kef:SubPolarityNegative"
+          },
+          {
+            "name": "DeskDbUp",
+            "keyCode": "PLUGIN:kef:DeskDbUp"
+          },
+          {
+            "name": "DeskDbDown",
+            "keyCode": "PLUGIN:kef:DeskDbDown"
+          },
+          {
+            "name": "WallDbUp",
+            "keyCode": "PLUGIN:kef:WallDbUp"
+          },
+          {
+            "name": "WallDbDown",
+            "keyCode": "PLUGIN:kef:WallDbDown"
+          },
+          {
+            "name": "TrebleDbUp",
+            "keyCode": "PLUGIN:kef:TrebleDbUp"
+          },
+          {
+            "name": "TrebleDbDown",
+            "keyCode": "PLUGIN:kef:TrebleDbDown"
+          },
+          {
+            "name": "HighPassHzUp",
+            "keyCode": "PLUGIN:kef:HighPassHzUp"
+          },
+          {
+            "name": "HighPassHzDown",
+            "keyCode": "PLUGIN:kef:HighPassHzDown"
+          },
+          {
+            "name": "SubLowPassHzUp",
+            "keyCode": "PLUGIN:kef:SubLowPassHzUp"
+          },
+          {
+            "name": "SubLowPassHzDown",
+            "keyCode": "PLUGIN:kef:SubLowPassHzDown"
+          },
+          {
+            "name": "SubGainUp",
+            "keyCode": "PLUGIN:kef:SubGainUp"
+          },
+          {
+            "name": "SubGainDown",
+            "keyCode": "PLUGIN:kef:SubGainDown"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:kef:TraceDump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cambridge-audio",
+      "name": "Cambridge Audio StreamMagic",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "Cambridge Audio streamers, receivers and pre-amps (Evo, CXN, CXR, Edge NQ, AXN10): power, volume, sources, playback, now playing and unit settings over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-cambridge-audio",
+      "download_url": "https://github.com/mase1981/hng-intg-cambridge-audio/releases/download/v0.1.0/cambridge-audio-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "9d03a2a56309fe9b61ae731ba6defb14267b25ae7b344735c347cf7ad57e991b",
+      "platform": "v4-time64",
+      "unpacked_bytes": 100142,
+      "requires_libs": [
+        "libbearssl.so.0"
+      ],
+      "device_definition": {
+        "device_type": "cambridge-audio",
+        "display_name": "Cambridge Audio StreamMagic",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:cambridge-audio:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:cambridge-audio:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:cambridge-audio:PowerToggle"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:cambridge-audio:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:cambridge-audio:VolumeDown"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:cambridge-audio:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:cambridge-audio:MuteOff"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:cambridge-audio:MuteToggle"
+          },
+          {
+            "name": "Play",
+            "keyCode": "PLUGIN:cambridge-audio:Play"
+          },
+          {
+            "name": "Pause",
+            "keyCode": "PLUGIN:cambridge-audio:Pause"
+          },
+          {
+            "name": "PlayPause",
+            "keyCode": "PLUGIN:cambridge-audio:PlayPause"
+          },
+          {
+            "name": "Stop",
+            "keyCode": "PLUGIN:cambridge-audio:Stop"
+          },
+          {
+            "name": "Next",
+            "keyCode": "PLUGIN:cambridge-audio:Next"
+          },
+          {
+            "name": "Previous",
+            "keyCode": "PLUGIN:cambridge-audio:Previous"
+          },
+          {
+            "name": "FastForward",
+            "keyCode": "PLUGIN:cambridge-audio:FastForward"
+          },
+          {
+            "name": "Rewind",
+            "keyCode": "PLUGIN:cambridge-audio:Rewind"
+          },
+          {
+            "name": "InputSource1",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource1"
+          },
+          {
+            "name": "InputSource2",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource2"
+          },
+          {
+            "name": "InputSource3",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource3"
+          },
+          {
+            "name": "InputSource4",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource4"
+          },
+          {
+            "name": "InputSource5",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource5"
+          },
+          {
+            "name": "InputSource6",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource6"
+          },
+          {
+            "name": "InputSource7",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource7"
+          },
+          {
+            "name": "InputSource8",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource8"
+          },
+          {
+            "name": "InputSource9",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource9"
+          },
+          {
+            "name": "InputSource10",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource10"
+          },
+          {
+            "name": "InputSource11",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource11"
+          },
+          {
+            "name": "InputSource12",
+            "keyCode": "PLUGIN:cambridge-audio:InputSource12"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "ShuffleOn",
+            "keyCode": "PLUGIN:cambridge-audio:ShuffleOn"
+          },
+          {
+            "name": "ShuffleOff",
+            "keyCode": "PLUGIN:cambridge-audio:ShuffleOff"
+          },
+          {
+            "name": "ShuffleToggle",
+            "keyCode": "PLUGIN:cambridge-audio:ShuffleToggle"
+          },
+          {
+            "name": "RepeatAll",
+            "keyCode": "PLUGIN:cambridge-audio:RepeatAll"
+          },
+          {
+            "name": "RepeatOne",
+            "keyCode": "PLUGIN:cambridge-audio:RepeatOne"
+          },
+          {
+            "name": "RepeatOff",
+            "keyCode": "PLUGIN:cambridge-audio:RepeatOff"
+          },
+          {
+            "name": "RepeatToggle",
+            "keyCode": "PLUGIN:cambridge-audio:RepeatToggle"
+          },
+          {
+            "name": "Preset1",
+            "keyCode": "PLUGIN:cambridge-audio:Preset1"
+          },
+          {
+            "name": "Preset2",
+            "keyCode": "PLUGIN:cambridge-audio:Preset2"
+          },
+          {
+            "name": "Preset3",
+            "keyCode": "PLUGIN:cambridge-audio:Preset3"
+          },
+          {
+            "name": "Preset4",
+            "keyCode": "PLUGIN:cambridge-audio:Preset4"
+          },
+          {
+            "name": "Preset5",
+            "keyCode": "PLUGIN:cambridge-audio:Preset5"
+          },
+          {
+            "name": "Preset6",
+            "keyCode": "PLUGIN:cambridge-audio:Preset6"
+          },
+          {
+            "name": "Preset7",
+            "keyCode": "PLUGIN:cambridge-audio:Preset7"
+          },
+          {
+            "name": "Preset8",
+            "keyCode": "PLUGIN:cambridge-audio:Preset8"
+          },
+          {
+            "name": "Preset9",
+            "keyCode": "PLUGIN:cambridge-audio:Preset9"
+          },
+          {
+            "name": "Preset10",
+            "keyCode": "PLUGIN:cambridge-audio:Preset10"
+          },
+          {
+            "name": "Preset11",
+            "keyCode": "PLUGIN:cambridge-audio:Preset11"
+          },
+          {
+            "name": "Preset12",
+            "keyCode": "PLUGIN:cambridge-audio:Preset12"
+          },
+          {
+            "name": "OutputSource1",
+            "keyCode": "PLUGIN:cambridge-audio:OutputSource1"
+          },
+          {
+            "name": "OutputSource2",
+            "keyCode": "PLUGIN:cambridge-audio:OutputSource2"
+          },
+          {
+            "name": "OutputSource3",
+            "keyCode": "PLUGIN:cambridge-audio:OutputSource3"
+          },
+          {
+            "name": "OutputSource4",
+            "keyCode": "PLUGIN:cambridge-audio:OutputSource4"
+          },
+          {
+            "name": "DisplayBright",
+            "keyCode": "PLUGIN:cambridge-audio:DisplayBright"
+          },
+          {
+            "name": "DisplayDim",
+            "keyCode": "PLUGIN:cambridge-audio:DisplayDim"
+          },
+          {
+            "name": "DisplayOff",
+            "keyCode": "PLUGIN:cambridge-audio:DisplayOff"
+          },
+          {
+            "name": "ControlBusAmplifier",
+            "keyCode": "PLUGIN:cambridge-audio:ControlBusAmplifier"
+          },
+          {
+            "name": "ControlBusReceiver",
+            "keyCode": "PLUGIN:cambridge-audio:ControlBusReceiver"
+          },
+          {
+            "name": "ControlBusOff",
+            "keyCode": "PLUGIN:cambridge-audio:ControlBusOff"
+          },
+          {
+            "name": "StandbyModeNetwork",
+            "keyCode": "PLUGIN:cambridge-audio:StandbyModeNetwork"
+          },
+          {
+            "name": "StandbyModeEco",
+            "keyCode": "PLUGIN:cambridge-audio:StandbyModeEco"
+          },
+          {
+            "name": "PreAmpOn",
+            "keyCode": "PLUGIN:cambridge-audio:PreAmpOn"
+          },
+          {
+            "name": "PreAmpOff",
+            "keyCode": "PLUGIN:cambridge-audio:PreAmpOff"
+          },
+          {
+            "name": "PreAmpToggle",
+            "keyCode": "PLUGIN:cambridge-audio:PreAmpToggle"
+          },
+          {
+            "name": "EqualizerOn",
+            "keyCode": "PLUGIN:cambridge-audio:EqualizerOn"
+          },
+          {
+            "name": "EqualizerOff",
+            "keyCode": "PLUGIN:cambridge-audio:EqualizerOff"
+          },
+          {
+            "name": "EqualizerToggle",
+            "keyCode": "PLUGIN:cambridge-audio:EqualizerToggle"
+          },
+          {
+            "name": "RoomCorrectionOn",
+            "keyCode": "PLUGIN:cambridge-audio:RoomCorrectionOn"
+          },
+          {
+            "name": "RoomCorrectionOff",
+            "keyCode": "PLUGIN:cambridge-audio:RoomCorrectionOff"
+          },
+          {
+            "name": "RoomCorrectionToggle",
+            "keyCode": "PLUGIN:cambridge-audio:RoomCorrectionToggle"
+          },
+          {
+            "name": "EarlyUpdatesOn",
+            "keyCode": "PLUGIN:cambridge-audio:EarlyUpdatesOn"
+          },
+          {
+            "name": "EarlyUpdatesOff",
+            "keyCode": "PLUGIN:cambridge-audio:EarlyUpdatesOff"
+          },
+          {
+            "name": "EarlyUpdatesToggle",
+            "keyCode": "PLUGIN:cambridge-audio:EarlyUpdatesToggle"
+          },
+          {
+            "name": "EqPresetFlat",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetFlat"
+          },
+          {
+            "name": "EqPresetBassBoost",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetBassBoost"
+          },
+          {
+            "name": "EqPresetBassReduction",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetBassReduction"
+          },
+          {
+            "name": "EqPresetVoiceClarity",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetVoiceClarity"
+          },
+          {
+            "name": "EqPresetTrebleBoost",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetTrebleBoost"
+          },
+          {
+            "name": "EqPresetTrebleReduction",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetTrebleReduction"
+          },
+          {
+            "name": "EqPresetTv",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetTv"
+          },
+          {
+            "name": "EqPresetMovie",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetMovie"
+          },
+          {
+            "name": "EqPresetGaming",
+            "keyCode": "PLUGIN:cambridge-audio:EqPresetGaming"
+          },
+          {
+            "name": "BalanceUp",
+            "keyCode": "PLUGIN:cambridge-audio:BalanceUp"
+          },
+          {
+            "name": "BalanceDown",
+            "keyCode": "PLUGIN:cambridge-audio:BalanceDown"
+          },
+          {
+            "name": "RoomCorrectionIntensityUp",
+            "keyCode": "PLUGIN:cambridge-audio:RoomCorrectionIntensityUp"
+          },
+          {
+            "name": "RoomCorrectionIntensityDown",
+            "keyCode": "PLUGIN:cambridge-audio:RoomCorrectionIntensityDown"
+          },
+          {
+            "name": "VolumeLimitUp",
+            "keyCode": "PLUGIN:cambridge-audio:VolumeLimitUp"
+          },
+          {
+            "name": "VolumeLimitDown",
+            "keyCode": "PLUGIN:cambridge-audio:VolumeLimitDown"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:cambridge-audio:TraceDump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jblav",
+      "name": "JBL MA AV Receivers",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "JBL MA510, MA710, MA7100HP and MA9100HP: power, volume, inputs, surround modes, tone, menu keys and settings over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-jblav",
+      "download_url": "https://github.com/mase1981/hng-intg-jblav/releases/download/v0.1.0/jblav-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "0aa7d12a977f281dac85f232b1e5cedbf06b69e82a1ebb49b8ed4e1d3d1a6e2d",
+      "platform": "v4-time64",
+      "unpacked_bytes": 75370,
+      "device_definition": {
+        "device_type": "jblav",
+        "display_name": "JBL MA AV Receivers",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:jblav:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:jblav:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:jblav:PowerToggle"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:jblav:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:jblav:VolumeDown"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:jblav:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:jblav:MuteOff"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:jblav:MuteToggle"
+          },
+          {
+            "name": "InputTv",
+            "keyCode": "PLUGIN:jblav:InputTv"
+          },
+          {
+            "name": "InputHdmi1",
+            "keyCode": "PLUGIN:jblav:InputHdmi1"
+          },
+          {
+            "name": "InputHdmi2",
+            "keyCode": "PLUGIN:jblav:InputHdmi2"
+          },
+          {
+            "name": "InputHdmi3",
+            "keyCode": "PLUGIN:jblav:InputHdmi3"
+          },
+          {
+            "name": "InputHdmi4",
+            "keyCode": "PLUGIN:jblav:InputHdmi4"
+          },
+          {
+            "name": "InputHdmi5",
+            "keyCode": "PLUGIN:jblav:InputHdmi5"
+          },
+          {
+            "name": "InputHdmi6",
+            "keyCode": "PLUGIN:jblav:InputHdmi6"
+          },
+          {
+            "name": "InputCoax",
+            "keyCode": "PLUGIN:jblav:InputCoax"
+          },
+          {
+            "name": "InputOptical",
+            "keyCode": "PLUGIN:jblav:InputOptical"
+          },
+          {
+            "name": "InputAnalog1",
+            "keyCode": "PLUGIN:jblav:InputAnalog1"
+          },
+          {
+            "name": "InputAnalog2",
+            "keyCode": "PLUGIN:jblav:InputAnalog2"
+          },
+          {
+            "name": "InputPhono",
+            "keyCode": "PLUGIN:jblav:InputPhono"
+          },
+          {
+            "name": "InputBluetooth",
+            "keyCode": "PLUGIN:jblav:InputBluetooth"
+          },
+          {
+            "name": "InputNetwork",
+            "keyCode": "PLUGIN:jblav:InputNetwork"
+          },
+          {
+            "name": "SurroundDolbySurround",
+            "keyCode": "PLUGIN:jblav:SurroundDolbySurround"
+          },
+          {
+            "name": "SurroundDtsNeuralX",
+            "keyCode": "PLUGIN:jblav:SurroundDtsNeuralX"
+          },
+          {
+            "name": "SurroundStereo20",
+            "keyCode": "PLUGIN:jblav:SurroundStereo20"
+          },
+          {
+            "name": "SurroundStereo21",
+            "keyCode": "PLUGIN:jblav:SurroundStereo21"
+          },
+          {
+            "name": "SurroundAllStereo",
+            "keyCode": "PLUGIN:jblav:SurroundAllStereo"
+          },
+          {
+            "name": "SurroundNative",
+            "keyCode": "PLUGIN:jblav:SurroundNative"
+          },
+          {
+            "name": "SurroundDolbyProLogic2",
+            "keyCode": "PLUGIN:jblav:SurroundDolbyProLogic2"
+          },
+          {
+            "name": "DirectionUp",
+            "keyCode": "PLUGIN:jblav:DirectionUp"
+          },
+          {
+            "name": "DirectionDown",
+            "keyCode": "PLUGIN:jblav:DirectionDown"
+          },
+          {
+            "name": "DirectionLeft",
+            "keyCode": "PLUGIN:jblav:DirectionLeft"
+          },
+          {
+            "name": "DirectionRight",
+            "keyCode": "PLUGIN:jblav:DirectionRight"
+          },
+          {
+            "name": "Select",
+            "keyCode": "PLUGIN:jblav:Select"
+          },
+          {
+            "name": "Menu",
+            "keyCode": "PLUGIN:jblav:Menu"
+          },
+          {
+            "name": "Back",
+            "keyCode": "PLUGIN:jblav:Back"
+          },
+          {
+            "name": "DisplayDim",
+            "keyCode": "PLUGIN:jblav:DisplayDim"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "TrebleUp",
+            "keyCode": "PLUGIN:jblav:TrebleUp"
+          },
+          {
+            "name": "TrebleDown",
+            "keyCode": "PLUGIN:jblav:TrebleDown"
+          },
+          {
+            "name": "BassUp",
+            "keyCode": "PLUGIN:jblav:BassUp"
+          },
+          {
+            "name": "BassDown",
+            "keyCode": "PLUGIN:jblav:BassDown"
+          },
+          {
+            "name": "RoomEqOn",
+            "keyCode": "PLUGIN:jblav:RoomEqOn"
+          },
+          {
+            "name": "RoomEqOff",
+            "keyCode": "PLUGIN:jblav:RoomEqOff"
+          },
+          {
+            "name": "DialogEnhancedOn",
+            "keyCode": "PLUGIN:jblav:DialogEnhancedOn"
+          },
+          {
+            "name": "DialogEnhancedOff",
+            "keyCode": "PLUGIN:jblav:DialogEnhancedOff"
+          },
+          {
+            "name": "DolbyAudioModeOn",
+            "keyCode": "PLUGIN:jblav:DolbyAudioModeOn"
+          },
+          {
+            "name": "DolbyAudioModeOff",
+            "keyCode": "PLUGIN:jblav:DolbyAudioModeOff"
+          },
+          {
+            "name": "DolbyAudioModeToggle",
+            "keyCode": "PLUGIN:jblav:DolbyAudioModeToggle"
+          },
+          {
+            "name": "PartyModeOn",
+            "keyCode": "PLUGIN:jblav:PartyModeOn"
+          },
+          {
+            "name": "PartyModeOff",
+            "keyCode": "PLUGIN:jblav:PartyModeOff"
+          },
+          {
+            "name": "DrcOn",
+            "keyCode": "PLUGIN:jblav:DrcOn"
+          },
+          {
+            "name": "DrcOff",
+            "keyCode": "PLUGIN:jblav:DrcOff"
+          },
+          {
+            "name": "Reboot",
+            "keyCode": "PLUGIN:jblav:Reboot"
+          },
+          {
+            "name": "FactoryReset",
+            "keyCode": "PLUGIN:jblav:FactoryReset"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:jblav:TraceDump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "monoprice-htp1",
+      "name": "Monoprice HTP-1",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "Monoprice Monolith HTP-1 processor: power, volume, inputs, sound modes, remote-control keys, Dirac slots, seat shaker and trims over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-monoprice-htp1",
+      "download_url": "https://github.com/mase1981/hng-intg-monoprice-htp1/releases/download/v0.1.0/monoprice-htp1-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "1a9b37a05eb60ecc336edd58547ee5c9dea93d01f84ffae67e66428c9f654f69",
+      "platform": "v4-time64",
+      "unpacked_bytes": 98728,
+      "requires_libs": [
+        "libbearssl.so.0"
+      ],
+      "device_definition": {
+        "device_type": "monoprice-htp1",
+        "display_name": "Monoprice HTP-1",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:monoprice-htp1:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:monoprice-htp1:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:PowerToggle"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:monoprice-htp1:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:monoprice-htp1:VolumeDown"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:monoprice-htp1:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:monoprice-htp1:MuteOff"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:MuteToggle"
+          },
+          {
+            "name": "SoundModeDirect",
+            "keyCode": "PLUGIN:monoprice-htp1:SoundModeDirect"
+          },
+          {
+            "name": "SoundModeNative",
+            "keyCode": "PLUGIN:monoprice-htp1:SoundModeNative"
+          },
+          {
+            "name": "SoundModeDolbySurround",
+            "keyCode": "PLUGIN:monoprice-htp1:SoundModeDolbySurround"
+          },
+          {
+            "name": "SoundModeDtsNeuralX",
+            "keyCode": "PLUGIN:monoprice-htp1:SoundModeDtsNeuralX"
+          },
+          {
+            "name": "SoundModeAuro3D",
+            "keyCode": "PLUGIN:monoprice-htp1:SoundModeAuro3D"
+          },
+          {
+            "name": "SoundModeStereo",
+            "keyCode": "PLUGIN:monoprice-htp1:SoundModeStereo"
+          },
+          {
+            "name": "InputHdmi1",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi1"
+          },
+          {
+            "name": "InputHdmi2",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi2"
+          },
+          {
+            "name": "InputHdmi3",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi3"
+          },
+          {
+            "name": "InputHdmi4",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi4"
+          },
+          {
+            "name": "InputHdmi5",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi5"
+          },
+          {
+            "name": "InputHdmi6",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi6"
+          },
+          {
+            "name": "InputHdmi7",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi7"
+          },
+          {
+            "name": "InputHdmi8",
+            "keyCode": "PLUGIN:monoprice-htp1:InputHdmi8"
+          },
+          {
+            "name": "InputTv",
+            "keyCode": "PLUGIN:monoprice-htp1:InputTv"
+          },
+          {
+            "name": "InputUsb",
+            "keyCode": "PLUGIN:monoprice-htp1:InputUsb"
+          },
+          {
+            "name": "InputAes",
+            "keyCode": "PLUGIN:monoprice-htp1:InputAes"
+          },
+          {
+            "name": "InputBluetooth",
+            "keyCode": "PLUGIN:monoprice-htp1:InputBluetooth"
+          },
+          {
+            "name": "InputAnalog1",
+            "keyCode": "PLUGIN:monoprice-htp1:InputAnalog1"
+          },
+          {
+            "name": "InputAnalog2",
+            "keyCode": "PLUGIN:monoprice-htp1:InputAnalog2"
+          },
+          {
+            "name": "InputOptical1",
+            "keyCode": "PLUGIN:monoprice-htp1:InputOptical1"
+          },
+          {
+            "name": "InputOptical2",
+            "keyCode": "PLUGIN:monoprice-htp1:InputOptical2"
+          },
+          {
+            "name": "InputOptical3",
+            "keyCode": "PLUGIN:monoprice-htp1:InputOptical3"
+          },
+          {
+            "name": "InputCoaxial1",
+            "keyCode": "PLUGIN:monoprice-htp1:InputCoaxial1"
+          },
+          {
+            "name": "InputCoaxial2",
+            "keyCode": "PLUGIN:monoprice-htp1:InputCoaxial2"
+          },
+          {
+            "name": "InputCoaxial3",
+            "keyCode": "PLUGIN:monoprice-htp1:InputCoaxial3"
+          },
+          {
+            "name": "InputRoon",
+            "keyCode": "PLUGIN:monoprice-htp1:InputRoon"
+          },
+          {
+            "name": "LastInput",
+            "keyCode": "PLUGIN:monoprice-htp1:LastInput"
+          },
+          {
+            "name": "HdmiNext",
+            "keyCode": "PLUGIN:monoprice-htp1:HdmiNext"
+          },
+          {
+            "name": "SpdifNext",
+            "keyCode": "PLUGIN:monoprice-htp1:SpdifNext"
+          },
+          {
+            "name": "AnalogNext",
+            "keyCode": "PLUGIN:monoprice-htp1:AnalogNext"
+          },
+          {
+            "name": "StreamNext",
+            "keyCode": "PLUGIN:monoprice-htp1:StreamNext"
+          },
+          {
+            "name": "Info",
+            "keyCode": "PLUGIN:monoprice-htp1:Info"
+          },
+          {
+            "name": "DisplayDim",
+            "keyCode": "PLUGIN:monoprice-htp1:DisplayDim"
+          },
+          {
+            "name": "NightOn",
+            "keyCode": "PLUGIN:monoprice-htp1:NightOn"
+          },
+          {
+            "name": "NightOff",
+            "keyCode": "PLUGIN:monoprice-htp1:NightOff"
+          },
+          {
+            "name": "NightToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:NightToggle"
+          },
+          {
+            "name": "DiracOn",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracOn"
+          },
+          {
+            "name": "DiracOff",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracOff"
+          },
+          {
+            "name": "DiracToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracToggle"
+          },
+          {
+            "name": "ToneControlToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:ToneControlToggle"
+          },
+          {
+            "name": "PeqToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:PeqToggle"
+          },
+          {
+            "name": "DialogUp",
+            "keyCode": "PLUGIN:monoprice-htp1:DialogUp"
+          },
+          {
+            "name": "DialogDown",
+            "keyCode": "PLUGIN:monoprice-htp1:DialogDown"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "BluetoothPair",
+            "keyCode": "PLUGIN:monoprice-htp1:BluetoothPair"
+          },
+          {
+            "name": "Red",
+            "keyCode": "PLUGIN:monoprice-htp1:Red"
+          },
+          {
+            "name": "Green",
+            "keyCode": "PLUGIN:monoprice-htp1:Green"
+          },
+          {
+            "name": "Yellow",
+            "keyCode": "PLUGIN:monoprice-htp1:Yellow"
+          },
+          {
+            "name": "Blue",
+            "keyCode": "PLUGIN:monoprice-htp1:Blue"
+          },
+          {
+            "name": "A",
+            "keyCode": "PLUGIN:monoprice-htp1:A"
+          },
+          {
+            "name": "B",
+            "keyCode": "PLUGIN:monoprice-htp1:B"
+          },
+          {
+            "name": "C",
+            "keyCode": "PLUGIN:monoprice-htp1:C"
+          },
+          {
+            "name": "D",
+            "keyCode": "PLUGIN:monoprice-htp1:D"
+          },
+          {
+            "name": "Preset1",
+            "keyCode": "PLUGIN:monoprice-htp1:Preset1"
+          },
+          {
+            "name": "Preset2",
+            "keyCode": "PLUGIN:monoprice-htp1:Preset2"
+          },
+          {
+            "name": "Preset3",
+            "keyCode": "PLUGIN:monoprice-htp1:Preset3"
+          },
+          {
+            "name": "Preset4",
+            "keyCode": "PLUGIN:monoprice-htp1:Preset4"
+          },
+          {
+            "name": "LoudnessOn",
+            "keyCode": "PLUGIN:monoprice-htp1:LoudnessOn"
+          },
+          {
+            "name": "LoudnessOff",
+            "keyCode": "PLUGIN:monoprice-htp1:LoudnessOff"
+          },
+          {
+            "name": "LoudnessToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:LoudnessToggle"
+          },
+          {
+            "name": "BassUp",
+            "keyCode": "PLUGIN:monoprice-htp1:BassUp"
+          },
+          {
+            "name": "BassDown",
+            "keyCode": "PLUGIN:monoprice-htp1:BassDown"
+          },
+          {
+            "name": "TrebleUp",
+            "keyCode": "PLUGIN:monoprice-htp1:TrebleUp"
+          },
+          {
+            "name": "TrebleDown",
+            "keyCode": "PLUGIN:monoprice-htp1:TrebleDown"
+          },
+          {
+            "name": "LipSyncUp",
+            "keyCode": "PLUGIN:monoprice-htp1:LipSyncUp"
+          },
+          {
+            "name": "LipSyncDown",
+            "keyCode": "PLUGIN:monoprice-htp1:LipSyncDown"
+          },
+          {
+            "name": "LoudnessLevelUp",
+            "keyCode": "PLUGIN:monoprice-htp1:LoudnessLevelUp"
+          },
+          {
+            "name": "LoudnessLevelDown",
+            "keyCode": "PLUGIN:monoprice-htp1:LoudnessLevelDown"
+          },
+          {
+            "name": "UserInput1",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput1"
+          },
+          {
+            "name": "UserInput2",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput2"
+          },
+          {
+            "name": "UserInput3",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput3"
+          },
+          {
+            "name": "UserInput4",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput4"
+          },
+          {
+            "name": "UserInput5",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput5"
+          },
+          {
+            "name": "UserInput6",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput6"
+          },
+          {
+            "name": "UserInput7",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput7"
+          },
+          {
+            "name": "UserInput8",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput8"
+          },
+          {
+            "name": "UserInput9",
+            "keyCode": "PLUGIN:monoprice-htp1:UserInput9"
+          },
+          {
+            "name": "DiracFilter1",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracFilter1"
+          },
+          {
+            "name": "DiracFilter2",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracFilter2"
+          },
+          {
+            "name": "DiracFilter3",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracFilter3"
+          },
+          {
+            "name": "DiracFilter4",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracFilter4"
+          },
+          {
+            "name": "DiracFilter5",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracFilter5"
+          },
+          {
+            "name": "DiracFilter6",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracFilter6"
+          },
+          {
+            "name": "HeadphoneEq",
+            "keyCode": "PLUGIN:monoprice-htp1:HeadphoneEq"
+          },
+          {
+            "name": "DiracSlot1",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracSlot1"
+          },
+          {
+            "name": "DiracSlot2",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracSlot2"
+          },
+          {
+            "name": "DiracSlot3",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracSlot3"
+          },
+          {
+            "name": "DiracSlot4",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracSlot4"
+          },
+          {
+            "name": "DiracSlot5",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracSlot5"
+          },
+          {
+            "name": "DiracSlot6",
+            "keyCode": "PLUGIN:monoprice-htp1:DiracSlot6"
+          },
+          {
+            "name": "SeatShakerMuteOn",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerMuteOn"
+          },
+          {
+            "name": "SeatShakerMuteOff",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerMuteOff"
+          },
+          {
+            "name": "SeatShakerMuteToggle",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerMuteToggle"
+          },
+          {
+            "name": "SeatShakerPreset1",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerPreset1"
+          },
+          {
+            "name": "SeatShakerPreset2",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerPreset2"
+          },
+          {
+            "name": "SeatShakerPreset3",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerPreset3"
+          },
+          {
+            "name": "SeatShakerPreset4",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerPreset4"
+          },
+          {
+            "name": "SeatShakerPreset5",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerPreset5"
+          },
+          {
+            "name": "SeatShakerPreset6",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerPreset6"
+          },
+          {
+            "name": "SeatShakerTrimUp",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerTrimUp"
+          },
+          {
+            "name": "SeatShakerTrimDown",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerTrimDown"
+          },
+          {
+            "name": "SeatShakerLfeGainUp",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerLfeGainUp"
+          },
+          {
+            "name": "SeatShakerLfeGainDown",
+            "keyCode": "PLUGIN:monoprice-htp1:SeatShakerLfeGainDown"
+          },
+          {
+            "name": "CenterTrimUp",
+            "keyCode": "PLUGIN:monoprice-htp1:CenterTrimUp"
+          },
+          {
+            "name": "CenterTrimDown",
+            "keyCode": "PLUGIN:monoprice-htp1:CenterTrimDown"
+          },
+          {
+            "name": "LfeTrimUp",
+            "keyCode": "PLUGIN:monoprice-htp1:LfeTrimUp"
+          },
+          {
+            "name": "LfeTrimDown",
+            "keyCode": "PLUGIN:monoprice-htp1:LfeTrimDown"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:monoprice-htp1:TraceDump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arcam",
+      "name": "Arcam AV Receivers",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "Arcam receivers, processors, amplifiers and streamers (and JBL Synthesis SDP): power, volume, mute, inputs, sound modes and menu keys over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-arcam",
+      "download_url": "https://github.com/mase1981/hng-intg-arcam/releases/download/v0.1.0/arcam-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "2536359aae8ae62a050f7cb595ee7760a334dc1cc36305b03a8b40dfb1dadb95",
+      "platform": "v4-time64",
+      "unpacked_bytes": 76476,
+      "device_definition": {
+        "device_type": "arcam",
+        "display_name": "Arcam AV Receivers",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "series",
+            "label": "Series (hda, 860, 450, sa, pa or st)",
+            "type": "string",
+            "placeholder": "hda"
+          },
+          {
+            "key": "zone",
+            "label": "Zone (1 or 2)",
+            "type": "string",
+            "placeholder": "1"
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:arcam:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:arcam:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:arcam:PowerToggle"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:arcam:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:arcam:VolumeDown"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:arcam:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:arcam:MuteOff"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:arcam:MuteToggle"
+          },
+          {
+            "name": "DirectionUp",
+            "keyCode": "PLUGIN:arcam:DirectionUp"
+          },
+          {
+            "name": "DirectionDown",
+            "keyCode": "PLUGIN:arcam:DirectionDown"
+          },
+          {
+            "name": "DirectionLeft",
+            "keyCode": "PLUGIN:arcam:DirectionLeft"
+          },
+          {
+            "name": "DirectionRight",
+            "keyCode": "PLUGIN:arcam:DirectionRight"
+          },
+          {
+            "name": "Select",
+            "keyCode": "PLUGIN:arcam:Select"
+          },
+          {
+            "name": "Menu",
+            "keyCode": "PLUGIN:arcam:Menu"
+          },
+          {
+            "name": "Back",
+            "keyCode": "PLUGIN:arcam:Back"
+          },
+          {
+            "name": "Info",
+            "keyCode": "PLUGIN:arcam:Info"
+          },
+          {
+            "name": "Display",
+            "keyCode": "PLUGIN:arcam:Display"
+          },
+          {
+            "name": "Mode",
+            "keyCode": "PLUGIN:arcam:Mode"
+          },
+          {
+            "name": "Direct",
+            "keyCode": "PLUGIN:arcam:Direct"
+          },
+          {
+            "name": "InputCd",
+            "keyCode": "PLUGIN:arcam:InputCd"
+          },
+          {
+            "name": "InputBd",
+            "keyCode": "PLUGIN:arcam:InputBd"
+          },
+          {
+            "name": "InputAv",
+            "keyCode": "PLUGIN:arcam:InputAv"
+          },
+          {
+            "name": "InputSat",
+            "keyCode": "PLUGIN:arcam:InputSat"
+          },
+          {
+            "name": "InputPvr",
+            "keyCode": "PLUGIN:arcam:InputPvr"
+          },
+          {
+            "name": "InputVcr",
+            "keyCode": "PLUGIN:arcam:InputVcr"
+          },
+          {
+            "name": "InputAux",
+            "keyCode": "PLUGIN:arcam:InputAux"
+          },
+          {
+            "name": "InputFm",
+            "keyCode": "PLUGIN:arcam:InputFm"
+          },
+          {
+            "name": "InputDab",
+            "keyCode": "PLUGIN:arcam:InputDab"
+          },
+          {
+            "name": "InputNet",
+            "keyCode": "PLUGIN:arcam:InputNet"
+          },
+          {
+            "name": "InputUsb",
+            "keyCode": "PLUGIN:arcam:InputUsb"
+          },
+          {
+            "name": "InputStb",
+            "keyCode": "PLUGIN:arcam:InputStb"
+          },
+          {
+            "name": "InputUhd",
+            "keyCode": "PLUGIN:arcam:InputUhd"
+          },
+          {
+            "name": "InputBt",
+            "keyCode": "PLUGIN:arcam:InputBt"
+          },
+          {
+            "name": "InputGame",
+            "keyCode": "PLUGIN:arcam:InputGame"
+          },
+          {
+            "name": "InputPhono",
+            "keyCode": "PLUGIN:arcam:InputPhono"
+          },
+          {
+            "name": "InputArc",
+            "keyCode": "PLUGIN:arcam:InputArc"
+          },
+          {
+            "name": "InputRadio",
+            "keyCode": "PLUGIN:arcam:InputRadio"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "TunerBand",
+            "keyCode": "PLUGIN:arcam:TunerBand"
+          },
+          {
+            "name": "PresetUp",
+            "keyCode": "PLUGIN:arcam:PresetUp"
+          },
+          {
+            "name": "PresetDown",
+            "keyCode": "PLUGIN:arcam:PresetDown"
+          },
+          {
+            "name": "InputDig1",
+            "keyCode": "PLUGIN:arcam:InputDig1"
+          },
+          {
+            "name": "InputDig2",
+            "keyCode": "PLUGIN:arcam:InputDig2"
+          },
+          {
+            "name": "InputDig3",
+            "keyCode": "PLUGIN:arcam:InputDig3"
+          },
+          {
+            "name": "InputDig4",
+            "keyCode": "PLUGIN:arcam:InputDig4"
+          },
+          {
+            "name": "InputUsbStreamer",
+            "keyCode": "PLUGIN:arcam:InputUsbStreamer"
+          },
+          {
+            "name": "InputNetStreamer",
+            "keyCode": "PLUGIN:arcam:InputNetStreamer"
+          },
+          {
+            "name": "SoundModeStereo",
+            "keyCode": "PLUGIN:arcam:SoundModeStereo"
+          },
+          {
+            "name": "SoundModeDolbyPl2Movie",
+            "keyCode": "PLUGIN:arcam:SoundModeDolbyPl2Movie"
+          },
+          {
+            "name": "SoundModeDolbyPl2Music",
+            "keyCode": "PLUGIN:arcam:SoundModeDolbyPl2Music"
+          },
+          {
+            "name": "SoundModeDolbyPl2Game",
+            "keyCode": "PLUGIN:arcam:SoundModeDolbyPl2Game"
+          },
+          {
+            "name": "SoundModeDolbyPl",
+            "keyCode": "PLUGIN:arcam:SoundModeDolbyPl"
+          },
+          {
+            "name": "SoundModeDtsNeo6Cinema",
+            "keyCode": "PLUGIN:arcam:SoundModeDtsNeo6Cinema"
+          },
+          {
+            "name": "SoundModeDtsNeo6Music",
+            "keyCode": "PLUGIN:arcam:SoundModeDtsNeo6Music"
+          },
+          {
+            "name": "SoundModeMchStereo",
+            "keyCode": "PLUGIN:arcam:SoundModeMchStereo"
+          },
+          {
+            "name": "SoundModeMultiChannel",
+            "keyCode": "PLUGIN:arcam:SoundModeMultiChannel"
+          },
+          {
+            "name": "SoundModeDolbySurround",
+            "keyCode": "PLUGIN:arcam:SoundModeDolbySurround"
+          },
+          {
+            "name": "SoundModeDtsNeuralX",
+            "keyCode": "PLUGIN:arcam:SoundModeDtsNeuralX"
+          },
+          {
+            "name": "SoundModeDtsVirtualX",
+            "keyCode": "PLUGIN:arcam:SoundModeDtsVirtualX"
+          },
+          {
+            "name": "SoundModeDolbyVirtualHeight",
+            "keyCode": "PLUGIN:arcam:SoundModeDolbyVirtualHeight"
+          },
+          {
+            "name": "SoundModeAuroNative",
+            "keyCode": "PLUGIN:arcam:SoundModeAuroNative"
+          },
+          {
+            "name": "SoundModeAuroMatic3D",
+            "keyCode": "PLUGIN:arcam:SoundModeAuroMatic3D"
+          },
+          {
+            "name": "SoundModeAuro2D",
+            "keyCode": "PLUGIN:arcam:SoundModeAuro2D"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:arcam:TraceDump"
+          }
+        ]
+      }
     }
   ]
 }

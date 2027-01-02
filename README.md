@@ -18,6 +18,11 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 | [Weather](https://github.com/mase1981/hng-intg-weather) | The weather of a town from Open-Meteo for the Weather app on the touchscreen remotes: now, the next 6 hours and 5 days | [hng-intg-weather](https://github.com/mase1981/hng-intg-weather) |
 | [Player for LMS](https://github.com/mase1981/hng-intg-lmserver) | A player of Lyrion Music Server: transport, seek, shuffle, repeat, and the song, on the Hub | [hng-intg-lmserver](https://github.com/mase1981/hng-intg-lmserver) |
 | [Player for Roon](https://github.com/mase1981/hng-intg-roon) | A Roon zone: transport, seek, shuffle, repeat, Roon Radio, and the song, on the Hub | [hng-intg-roon](https://github.com/mase1981/hng-intg-roon) |
+| [KEF Wireless Speakers](https://github.com/mase1981/hng-intg-kef) | KEF LS50 Wireless and LSX (first generation): power, volume, inputs, playback and speaker settings, with live state. Not tested on a real device. | [hng-intg-kef](https://github.com/mase1981/hng-intg-kef) |
+| [Cambridge Audio StreamMagic](https://github.com/mase1981/hng-intg-cambridge-audio) | Cambridge Audio StreamMagic units: power, volume, sources, playback, now playing and unit settings. Not tested on a real device. | [hng-intg-cambridge-audio](https://github.com/mase1981/hng-intg-cambridge-audio) |
+| [JBL MA AV Receivers](https://github.com/mase1981/hng-intg-jblav) | JBL MA510, MA710, MA7100HP and MA9100HP: power, volume, inputs, surround modes, menu keys and settings. Not tested on a real device. | [hng-intg-jblav](https://github.com/mase1981/hng-intg-jblav) |
+| [Monoprice HTP-1](https://github.com/mase1981/hng-intg-monoprice-htp1) | Monoprice Monolith HTP-1: power, volume, inputs, sound modes, remote keys, Dirac slots and trims. Not tested on a real device. | [hng-intg-monoprice-htp1](https://github.com/mase1981/hng-intg-monoprice-htp1) |
+| [Arcam AV Receivers](https://github.com/mase1981/hng-intg-arcam) | Arcam receivers, processors and amplifiers: power, volume, mute, inputs, sound modes and menu keys. Not tested on a real device. | [hng-intg-arcam](https://github.com/mase1981/hng-intg-arcam) |
 
 ## Files
 

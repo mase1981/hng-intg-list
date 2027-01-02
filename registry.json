@@ -74,6 +74,66 @@
       "official": false,
       "custom": true,
       "min_harmony_version": "4.0.0"
+    },
+    {
+      "id": "kef",
+      "name": "KEF Wireless Speakers",
+      "description": "KEF LS50 Wireless and LSX (first generation): power, volume, inputs, playback and speaker settings, with live state. Not tested on a real device.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-kef",
+      "categories": ["media-player"],
+      "plugin_id": "kef",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "cambridge-audio",
+      "name": "Cambridge Audio StreamMagic",
+      "description": "Cambridge Audio StreamMagic units: power, volume, sources, playback, now playing and unit settings. Not tested on a real device.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-cambridge-audio",
+      "categories": ["media-player"],
+      "plugin_id": "cambridge-audio",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "jblav",
+      "name": "JBL MA AV Receivers",
+      "description": "JBL MA510, MA710, MA7100HP and MA9100HP: power, volume, inputs, surround modes, menu keys and settings. Not tested on a real device.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-jblav",
+      "categories": ["av-receiver"],
+      "plugin_id": "jblav",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "monoprice-htp1",
+      "name": "Monoprice HTP-1",
+      "description": "Monoprice Monolith HTP-1: power, volume, inputs, sound modes, remote keys, Dirac slots and trims. Not tested on a real device.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-monoprice-htp1",
+      "categories": ["av-receiver"],
+      "plugin_id": "monoprice-htp1",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
+    },
+    {
+      "id": "arcam",
+      "name": "Arcam AV Receivers",
+      "description": "Arcam receivers, processors and amplifiers: power, volume, mute, inputs, sound modes and menu keys. Not tested on a real device.",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/hng-intg-arcam",
+      "categories": ["av-receiver"],
+      "plugin_id": "arcam",
+      "official": false,
+      "custom": true,
+      "min_harmony_version": "4.1.0"
     }
   ],
   "categories": [
