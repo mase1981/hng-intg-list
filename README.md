@@ -26,7 +26,7 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 
 ## Credits
 
-The idea of one community list for integrations comes from [uc-intg-list](https://github.com/JackJPowell/uc-intg-list) by [Jack Powell](https://github.com/JackJPowell), which does this for the Unfolded Circle Remote. Thank you, Jack.
+The idea of one community list for integrations comes from [uc-intg-list](https://github.com/JackJPowell/uc-intg-list) by [Jack Powell](https://github.com/JackJPowell) (@JackJPowell), which does this for the Unfolded Circle Remote. Thank you, Jack.
 
 ## License
 
