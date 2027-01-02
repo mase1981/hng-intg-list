@@ -23,6 +23,9 @@ Community plugins for [Harmony-NG](https://github.com/Harmony-NG/harmony-ng) by 
 | [JBL MA AV Receivers](https://github.com/mase1981/hng-intg-jblav) | JBL MA510, MA710, MA7100HP and MA9100HP: power, volume, inputs, surround modes, menu keys and settings. Not tested on a real device. | [hng-intg-jblav](https://github.com/mase1981/hng-intg-jblav) |
 | [Monoprice HTP-1](https://github.com/mase1981/hng-intg-monoprice-htp1) | Monoprice Monolith HTP-1: power, volume, inputs, sound modes, remote keys, Dirac slots and trims. Not tested on a real device. | [hng-intg-monoprice-htp1](https://github.com/mase1981/hng-intg-monoprice-htp1) |
 | [Arcam AV Receivers](https://github.com/mase1981/hng-intg-arcam) | Arcam receivers, processors and amplifiers: power, volume, mute, inputs, sound modes and menu keys. Not tested on a real device. | [hng-intg-arcam](https://github.com/mase1981/hng-intg-arcam) |
+| [Anthem AV Receiver](https://github.com/mase1981/hng-intg-anthem) | Anthem MRX receivers and AVM processors: power, volume, inputs, listening modes, speaker levels and menu keys per zone. Not tested on a real device. | [hng-intg-anthem](https://github.com/mase1981/hng-intg-anthem) |
+| [madVR Envy](https://github.com/mase1981/hng-intg-madvr) | madVR Envy: power and Wake-on-LAN, menus, navigation, aspect ratio and picture toggles. Not tested on a real device. | [hng-intg-madvr](https://github.com/mase1981/hng-intg-madvr) |
+| [HEOS Player](https://github.com/mase1981/hng-intg-heos) | Denon and Marantz HEOS players: playback, volume, inputs, favourites and grouping with live state. Not tested on a real device. | [hng-intg-heos](https://github.com/mase1981/hng-intg-heos) |
 
 ## Files
 

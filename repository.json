@@ -2468,6 +2468,1083 @@
           }
         ]
       }
+    },
+    {
+      "id": "anthem",
+      "name": "Anthem AV Receiver",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "Anthem MRX and AVM: power, volume, inputs, listening modes, speaker levels and menu keys per zone, with live state, over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-anthem",
+      "download_url": "https://github.com/mase1981/hng-intg-anthem/releases/download/v0.1.0/anthem-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "7cb929ddba0f7e9e9acc2e530c4438a8cf7a7e64144aa95ba1d078b187aad82e",
+      "platform": "v4-time64",
+      "unpacked_bytes": 90350,
+      "device_definition": {
+        "device_type": "anthem",
+        "display_name": "Anthem AV Receiver",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "zone",
+            "label": "Zone",
+            "type": "string"
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:anthem:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:anthem:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:anthem:PowerToggle"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:anthem:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:anthem:VolumeDown"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:anthem:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:anthem:MuteOff"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:anthem:MuteToggle"
+          },
+          {
+            "name": "Input1",
+            "keyCode": "PLUGIN:anthem:Input1"
+          },
+          {
+            "name": "Input2",
+            "keyCode": "PLUGIN:anthem:Input2"
+          },
+          {
+            "name": "Input3",
+            "keyCode": "PLUGIN:anthem:Input3"
+          },
+          {
+            "name": "Input4",
+            "keyCode": "PLUGIN:anthem:Input4"
+          },
+          {
+            "name": "Input5",
+            "keyCode": "PLUGIN:anthem:Input5"
+          },
+          {
+            "name": "Input6",
+            "keyCode": "PLUGIN:anthem:Input6"
+          },
+          {
+            "name": "Input7",
+            "keyCode": "PLUGIN:anthem:Input7"
+          },
+          {
+            "name": "Input8",
+            "keyCode": "PLUGIN:anthem:Input8"
+          },
+          {
+            "name": "ModeNone",
+            "keyCode": "PLUGIN:anthem:ModeNone"
+          },
+          {
+            "name": "ModeAnthemLogicCinema",
+            "keyCode": "PLUGIN:anthem:ModeAnthemLogicCinema"
+          },
+          {
+            "name": "ModeAnthemLogicMusic",
+            "keyCode": "PLUGIN:anthem:ModeAnthemLogicMusic"
+          },
+          {
+            "name": "ModeDolbySurround",
+            "keyCode": "PLUGIN:anthem:ModeDolbySurround"
+          },
+          {
+            "name": "ModeDtsNeuralX",
+            "keyCode": "PLUGIN:anthem:ModeDtsNeuralX"
+          },
+          {
+            "name": "ModeDtsVirtualX",
+            "keyCode": "PLUGIN:anthem:ModeDtsVirtualX"
+          },
+          {
+            "name": "ModeAllChannelStereo",
+            "keyCode": "PLUGIN:anthem:ModeAllChannelStereo"
+          },
+          {
+            "name": "ModeMono",
+            "keyCode": "PLUGIN:anthem:ModeMono"
+          },
+          {
+            "name": "ModeAllChannelMono",
+            "keyCode": "PLUGIN:anthem:ModeAllChannelMono"
+          },
+          {
+            "name": "ModeNeo6Cinema",
+            "keyCode": "PLUGIN:anthem:ModeNeo6Cinema"
+          },
+          {
+            "name": "ModeNeo6Music",
+            "keyCode": "PLUGIN:anthem:ModeNeo6Music"
+          },
+          {
+            "name": "ModeStereo",
+            "keyCode": "PLUGIN:anthem:ModeStereo"
+          },
+          {
+            "name": "ModeUp",
+            "keyCode": "PLUGIN:anthem:ModeUp"
+          },
+          {
+            "name": "ModeDown",
+            "keyCode": "PLUGIN:anthem:ModeDown"
+          },
+          {
+            "name": "BassUp",
+            "keyCode": "PLUGIN:anthem:BassUp"
+          },
+          {
+            "name": "BassDown",
+            "keyCode": "PLUGIN:anthem:BassDown"
+          },
+          {
+            "name": "TrebleUp",
+            "keyCode": "PLUGIN:anthem:TrebleUp"
+          },
+          {
+            "name": "TrebleDown",
+            "keyCode": "PLUGIN:anthem:TrebleDown"
+          },
+          {
+            "name": "BalanceLeft",
+            "keyCode": "PLUGIN:anthem:BalanceLeft"
+          },
+          {
+            "name": "BalanceRight",
+            "keyCode": "PLUGIN:anthem:BalanceRight"
+          },
+          {
+            "name": "OnScreenInfo",
+            "keyCode": "PLUGIN:anthem:OnScreenInfo"
+          },
+          {
+            "name": "DirectionUp",
+            "keyCode": "PLUGIN:anthem:DirectionUp"
+          },
+          {
+            "name": "DirectionDown",
+            "keyCode": "PLUGIN:anthem:DirectionDown"
+          },
+          {
+            "name": "DirectionLeft",
+            "keyCode": "PLUGIN:anthem:DirectionLeft"
+          },
+          {
+            "name": "DirectionRight",
+            "keyCode": "PLUGIN:anthem:DirectionRight"
+          },
+          {
+            "name": "Select",
+            "keyCode": "PLUGIN:anthem:Select"
+          },
+          {
+            "name": "Setup",
+            "keyCode": "PLUGIN:anthem:Setup"
+          },
+          {
+            "name": "Back",
+            "keyCode": "PLUGIN:anthem:Back"
+          },
+          {
+            "name": "Info",
+            "keyCode": "PLUGIN:anthem:Info"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "Input9",
+            "keyCode": "PLUGIN:anthem:Input9"
+          },
+          {
+            "name": "Input10",
+            "keyCode": "PLUGIN:anthem:Input10"
+          },
+          {
+            "name": "Input11",
+            "keyCode": "PLUGIN:anthem:Input11"
+          },
+          {
+            "name": "Input12",
+            "keyCode": "PLUGIN:anthem:Input12"
+          },
+          {
+            "name": "Input13",
+            "keyCode": "PLUGIN:anthem:Input13"
+          },
+          {
+            "name": "Input14",
+            "keyCode": "PLUGIN:anthem:Input14"
+          },
+          {
+            "name": "Input15",
+            "keyCode": "PLUGIN:anthem:Input15"
+          },
+          {
+            "name": "Input16",
+            "keyCode": "PLUGIN:anthem:Input16"
+          },
+          {
+            "name": "Input17",
+            "keyCode": "PLUGIN:anthem:Input17"
+          },
+          {
+            "name": "Input18",
+            "keyCode": "PLUGIN:anthem:Input18"
+          },
+          {
+            "name": "Input19",
+            "keyCode": "PLUGIN:anthem:Input19"
+          },
+          {
+            "name": "Input20",
+            "keyCode": "PLUGIN:anthem:Input20"
+          },
+          {
+            "name": "Input21",
+            "keyCode": "PLUGIN:anthem:Input21"
+          },
+          {
+            "name": "Input22",
+            "keyCode": "PLUGIN:anthem:Input22"
+          },
+          {
+            "name": "Input23",
+            "keyCode": "PLUGIN:anthem:Input23"
+          },
+          {
+            "name": "Input24",
+            "keyCode": "PLUGIN:anthem:Input24"
+          },
+          {
+            "name": "Input25",
+            "keyCode": "PLUGIN:anthem:Input25"
+          },
+          {
+            "name": "Input26",
+            "keyCode": "PLUGIN:anthem:Input26"
+          },
+          {
+            "name": "Input27",
+            "keyCode": "PLUGIN:anthem:Input27"
+          },
+          {
+            "name": "Input28",
+            "keyCode": "PLUGIN:anthem:Input28"
+          },
+          {
+            "name": "Input29",
+            "keyCode": "PLUGIN:anthem:Input29"
+          },
+          {
+            "name": "Input30",
+            "keyCode": "PLUGIN:anthem:Input30"
+          },
+          {
+            "name": "VolumeDbMinus90",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus90"
+          },
+          {
+            "name": "VolumeDbMinus85",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus85"
+          },
+          {
+            "name": "VolumeDbMinus80",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus80"
+          },
+          {
+            "name": "VolumeDbMinus75",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus75"
+          },
+          {
+            "name": "VolumeDbMinus70",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus70"
+          },
+          {
+            "name": "VolumeDbMinus65",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus65"
+          },
+          {
+            "name": "VolumeDbMinus60",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus60"
+          },
+          {
+            "name": "VolumeDbMinus55",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus55"
+          },
+          {
+            "name": "VolumeDbMinus50",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus50"
+          },
+          {
+            "name": "VolumeDbMinus45",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus45"
+          },
+          {
+            "name": "VolumeDbMinus40",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus40"
+          },
+          {
+            "name": "VolumeDbMinus35",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus35"
+          },
+          {
+            "name": "VolumeDbMinus30",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus30"
+          },
+          {
+            "name": "VolumeDbMinus25",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus25"
+          },
+          {
+            "name": "VolumeDbMinus20",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus20"
+          },
+          {
+            "name": "VolumeDbMinus15",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus15"
+          },
+          {
+            "name": "VolumeDbMinus10",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus10"
+          },
+          {
+            "name": "VolumeDbMinus5",
+            "keyCode": "PLUGIN:anthem:VolumeDbMinus5"
+          },
+          {
+            "name": "VolumeDbZero",
+            "keyCode": "PLUGIN:anthem:VolumeDbZero"
+          },
+          {
+            "name": "DrcNormal",
+            "keyCode": "PLUGIN:anthem:DrcNormal"
+          },
+          {
+            "name": "DrcReduced",
+            "keyCode": "PLUGIN:anthem:DrcReduced"
+          },
+          {
+            "name": "DrcLateNight",
+            "keyCode": "PLUGIN:anthem:DrcLateNight"
+          },
+          {
+            "name": "CenterSpreadOn",
+            "keyCode": "PLUGIN:anthem:CenterSpreadOn"
+          },
+          {
+            "name": "CenterSpreadOff",
+            "keyCode": "PLUGIN:anthem:CenterSpreadOff"
+          },
+          {
+            "name": "ArcOn",
+            "keyCode": "PLUGIN:anthem:ArcOn"
+          },
+          {
+            "name": "ArcOff",
+            "keyCode": "PLUGIN:anthem:ArcOff"
+          },
+          {
+            "name": "BrightnessUp",
+            "keyCode": "PLUGIN:anthem:BrightnessUp"
+          },
+          {
+            "name": "BrightnessDown",
+            "keyCode": "PLUGIN:anthem:BrightnessDown"
+          },
+          {
+            "name": "DisplayAll",
+            "keyCode": "PLUGIN:anthem:DisplayAll"
+          },
+          {
+            "name": "DisplayVolumeOnly",
+            "keyCode": "PLUGIN:anthem:DisplayVolumeOnly"
+          },
+          {
+            "name": "HdmiBypassOff",
+            "keyCode": "PLUGIN:anthem:HdmiBypassOff"
+          },
+          {
+            "name": "HdmiBypassOn",
+            "keyCode": "PLUGIN:anthem:HdmiBypassOn"
+          },
+          {
+            "name": "CecOn",
+            "keyCode": "PLUGIN:anthem:CecOn"
+          },
+          {
+            "name": "CecOff",
+            "keyCode": "PLUGIN:anthem:CecOff"
+          },
+          {
+            "name": "SubwooferUp",
+            "keyCode": "PLUGIN:anthem:SubwooferUp"
+          },
+          {
+            "name": "SubwooferDown",
+            "keyCode": "PLUGIN:anthem:SubwooferDown"
+          },
+          {
+            "name": "FrontsUp",
+            "keyCode": "PLUGIN:anthem:FrontsUp"
+          },
+          {
+            "name": "FrontsDown",
+            "keyCode": "PLUGIN:anthem:FrontsDown"
+          },
+          {
+            "name": "CenterUp",
+            "keyCode": "PLUGIN:anthem:CenterUp"
+          },
+          {
+            "name": "CenterDown",
+            "keyCode": "PLUGIN:anthem:CenterDown"
+          },
+          {
+            "name": "SurroundsUp",
+            "keyCode": "PLUGIN:anthem:SurroundsUp"
+          },
+          {
+            "name": "SurroundsDown",
+            "keyCode": "PLUGIN:anthem:SurroundsDown"
+          },
+          {
+            "name": "BacksUp",
+            "keyCode": "PLUGIN:anthem:BacksUp"
+          },
+          {
+            "name": "BacksDown",
+            "keyCode": "PLUGIN:anthem:BacksDown"
+          },
+          {
+            "name": "HeightsUp",
+            "keyCode": "PLUGIN:anthem:HeightsUp"
+          },
+          {
+            "name": "HeightsDown",
+            "keyCode": "PLUGIN:anthem:HeightsDown"
+          },
+          {
+            "name": "PageUp",
+            "keyCode": "PLUGIN:anthem:PageUp"
+          },
+          {
+            "name": "PageDown",
+            "keyCode": "PLUGIN:anthem:PageDown"
+          },
+          {
+            "name": "Clear",
+            "keyCode": "PLUGIN:anthem:Clear"
+          },
+          {
+            "name": "Preset",
+            "keyCode": "PLUGIN:anthem:Preset"
+          },
+          {
+            "name": "Digit0",
+            "keyCode": "PLUGIN:anthem:Digit0"
+          },
+          {
+            "name": "Digit1",
+            "keyCode": "PLUGIN:anthem:Digit1"
+          },
+          {
+            "name": "Digit2",
+            "keyCode": "PLUGIN:anthem:Digit2"
+          },
+          {
+            "name": "Digit3",
+            "keyCode": "PLUGIN:anthem:Digit3"
+          },
+          {
+            "name": "Digit4",
+            "keyCode": "PLUGIN:anthem:Digit4"
+          },
+          {
+            "name": "Digit5",
+            "keyCode": "PLUGIN:anthem:Digit5"
+          },
+          {
+            "name": "Digit6",
+            "keyCode": "PLUGIN:anthem:Digit6"
+          },
+          {
+            "name": "Digit7",
+            "keyCode": "PLUGIN:anthem:Digit7"
+          },
+          {
+            "name": "Digit8",
+            "keyCode": "PLUGIN:anthem:Digit8"
+          },
+          {
+            "name": "Digit9",
+            "keyCode": "PLUGIN:anthem:Digit9"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:anthem:TraceDump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madvr",
+      "name": "madVR Envy",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "madVR Envy: power and Wake-on-LAN, menus, navigation, aspect ratio and picture toggles, with power and signal reported, over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-madvr",
+      "download_url": "https://github.com/mase1981/hng-intg-madvr/releases/download/v0.1.0/madvr-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "e318f1646f15a884cfd6c95759678b611205e45adfc00ddcb25d2a167c72db1a",
+      "platform": "v4-time64",
+      "unpacked_bytes": 75449,
+      "device_definition": {
+        "device_type": "madvr",
+        "display_name": "madVR Envy",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "mac",
+            "label": "MAC address",
+            "type": "string"
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:madvr:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:madvr:PowerOff"
+          },
+          {
+            "name": "PowerToggle",
+            "keyCode": "PLUGIN:madvr:PowerToggle"
+          },
+          {
+            "name": "Standby",
+            "keyCode": "PLUGIN:madvr:Standby"
+          },
+          {
+            "name": "FullPowerOff",
+            "keyCode": "PLUGIN:madvr:FullPowerOff"
+          },
+          {
+            "name": "Restart",
+            "keyCode": "PLUGIN:madvr:Restart"
+          },
+          {
+            "name": "ReloadSoftware",
+            "keyCode": "PLUGIN:madvr:ReloadSoftware"
+          },
+          {
+            "name": "DirectionUp",
+            "keyCode": "PLUGIN:madvr:DirectionUp"
+          },
+          {
+            "name": "DirectionDown",
+            "keyCode": "PLUGIN:madvr:DirectionDown"
+          },
+          {
+            "name": "DirectionLeft",
+            "keyCode": "PLUGIN:madvr:DirectionLeft"
+          },
+          {
+            "name": "DirectionRight",
+            "keyCode": "PLUGIN:madvr:DirectionRight"
+          },
+          {
+            "name": "Select",
+            "keyCode": "PLUGIN:madvr:Select"
+          },
+          {
+            "name": "Back",
+            "keyCode": "PLUGIN:madvr:Back"
+          },
+          {
+            "name": "MenuInfo",
+            "keyCode": "PLUGIN:madvr:MenuInfo"
+          },
+          {
+            "name": "MenuSettings",
+            "keyCode": "PLUGIN:madvr:MenuSettings"
+          },
+          {
+            "name": "MenuConfiguration",
+            "keyCode": "PLUGIN:madvr:MenuConfiguration"
+          },
+          {
+            "name": "MenuProfiles",
+            "keyCode": "PLUGIN:madvr:MenuProfiles"
+          },
+          {
+            "name": "MenuTestPatterns",
+            "keyCode": "PLUGIN:madvr:MenuTestPatterns"
+          },
+          {
+            "name": "CloseMenu",
+            "keyCode": "PLUGIN:madvr:CloseMenu"
+          },
+          {
+            "name": "Red",
+            "keyCode": "PLUGIN:madvr:Red"
+          },
+          {
+            "name": "Green",
+            "keyCode": "PLUGIN:madvr:Green"
+          },
+          {
+            "name": "Blue",
+            "keyCode": "PLUGIN:madvr:Blue"
+          },
+          {
+            "name": "Yellow",
+            "keyCode": "PLUGIN:madvr:Yellow"
+          },
+          {
+            "name": "Magenta",
+            "keyCode": "PLUGIN:madvr:Magenta"
+          },
+          {
+            "name": "Cyan",
+            "keyCode": "PLUGIN:madvr:Cyan"
+          },
+          {
+            "name": "AspectAuto",
+            "keyCode": "PLUGIN:madvr:AspectAuto"
+          },
+          {
+            "name": "AspectHold",
+            "keyCode": "PLUGIN:madvr:AspectHold"
+          },
+          {
+            "name": "Aspect4x3",
+            "keyCode": "PLUGIN:madvr:Aspect4x3"
+          },
+          {
+            "name": "Aspect16x9",
+            "keyCode": "PLUGIN:madvr:Aspect16x9"
+          },
+          {
+            "name": "Aspect185",
+            "keyCode": "PLUGIN:madvr:Aspect185"
+          },
+          {
+            "name": "Aspect200",
+            "keyCode": "PLUGIN:madvr:Aspect200"
+          },
+          {
+            "name": "Aspect220",
+            "keyCode": "PLUGIN:madvr:Aspect220"
+          },
+          {
+            "name": "Aspect235",
+            "keyCode": "PLUGIN:madvr:Aspect235"
+          },
+          {
+            "name": "Aspect240",
+            "keyCode": "PLUGIN:madvr:Aspect240"
+          },
+          {
+            "name": "Aspect255",
+            "keyCode": "PLUGIN:madvr:Aspect255"
+          },
+          {
+            "name": "Aspect276",
+            "keyCode": "PLUGIN:madvr:Aspect276"
+          },
+          {
+            "name": "ToneMapToggle",
+            "keyCode": "PLUGIN:madvr:ToneMapToggle"
+          },
+          {
+            "name": "ToneMapOn",
+            "keyCode": "PLUGIN:madvr:ToneMapOn"
+          },
+          {
+            "name": "ToneMapOff",
+            "keyCode": "PLUGIN:madvr:ToneMapOff"
+          },
+          {
+            "name": "HighlightRecoveryToggle",
+            "keyCode": "PLUGIN:madvr:HighlightRecoveryToggle"
+          },
+          {
+            "name": "ShadowRecoveryToggle",
+            "keyCode": "PLUGIN:madvr:ShadowRecoveryToggle"
+          },
+          {
+            "name": "ContrastRecoveryToggle",
+            "keyCode": "PLUGIN:madvr:ContrastRecoveryToggle"
+          },
+          {
+            "name": "Lut3dToggle",
+            "keyCode": "PLUGIN:madvr:Lut3dToggle"
+          },
+          {
+            "name": "ScreenBoundariesToggle",
+            "keyCode": "PLUGIN:madvr:ScreenBoundariesToggle"
+          },
+          {
+            "name": "HistogramToggle",
+            "keyCode": "PLUGIN:madvr:HistogramToggle"
+          },
+          {
+            "name": "DebugOsdToggle",
+            "keyCode": "PLUGIN:madvr:DebugOsdToggle"
+          },
+          {
+            "name": "GetSignalInfo",
+            "keyCode": "PLUGIN:madvr:GetSignalInfo"
+          },
+          {
+            "name": "GetAspectRatio",
+            "keyCode": "PLUGIN:madvr:GetAspectRatio"
+          },
+          {
+            "name": "GetMaskingRatio",
+            "keyCode": "PLUGIN:madvr:GetMaskingRatio"
+          },
+          {
+            "name": "GetTemperatures",
+            "keyCode": "PLUGIN:madvr:GetTemperatures"
+          },
+          {
+            "name": "GetMacAddress",
+            "keyCode": "PLUGIN:madvr:GetMacAddress"
+          },
+          {
+            "name": "Force1080p60",
+            "keyCode": "PLUGIN:madvr:Force1080p60"
+          },
+          {
+            "name": "Hotplug",
+            "keyCode": "PLUGIN:madvr:Hotplug"
+          },
+          {
+            "name": "RefreshLicense",
+            "keyCode": "PLUGIN:madvr:RefreshLicense"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:madvr:TraceDump"
+          }
+        ]
+      }
+    },
+    {
+      "id": "heos",
+      "name": "HEOS Player",
+      "version": "0.1.0",
+      "min_harmony_version": "4.1.0",
+      "author": "Meir Miyara",
+      "description": "HEOS player (Denon, Marantz): playback, volume, inputs, favourites and grouping with live state, over the local network",
+      "homepage": "https://github.com/mase1981/hng-intg-heos",
+      "download_url": "https://github.com/mase1981/hng-intg-heos/releases/download/v0.1.0/heos-v0.1.0-plugin-v4-time64.tar.gz",
+      "sha256": "84d99d87412b8f8a04655164ea0e79187d38943dc0fa83a16837d6c8d6c6ed46",
+      "platform": "v4-time64",
+      "unpacked_bytes": 83089,
+      "device_definition": {
+        "device_type": "heos",
+        "display_name": "HEOS Player",
+        "config_fields": [
+          {
+            "key": "host",
+            "label": "IP Address or Host Name",
+            "type": "string",
+            "placeholder": "device.local"
+          },
+          {
+            "key": "port",
+            "label": "Port (0 = default)",
+            "type": "number",
+            "default": 0
+          },
+          {
+            "key": "player",
+            "label": "Player",
+            "type": "string"
+          },
+          {
+            "key": "username",
+            "label": "Username",
+            "type": "string"
+          },
+          {
+            "key": "password",
+            "label": "Password",
+            "type": "password"
+          },
+          {
+            "key": "volume_step",
+            "label": "Volume step",
+            "type": "string"
+          },
+          {
+            "key": "trace",
+            "label": "Wire trace (1 = keep the last lines sent and received; the command TraceDump writes them to the plugin log)",
+            "type": "number",
+            "default": 0
+          }
+        ],
+        "default_commands": [
+          {
+            "name": "PowerOn",
+            "keyCode": "PLUGIN:heos:PowerOn"
+          },
+          {
+            "name": "PowerOff",
+            "keyCode": "PLUGIN:heos:PowerOff"
+          },
+          {
+            "name": "Play",
+            "keyCode": "PLUGIN:heos:Play"
+          },
+          {
+            "name": "Pause",
+            "keyCode": "PLUGIN:heos:Pause"
+          },
+          {
+            "name": "Stop",
+            "keyCode": "PLUGIN:heos:Stop"
+          },
+          {
+            "name": "PlayPause",
+            "keyCode": "PLUGIN:heos:PlayPause"
+          },
+          {
+            "name": "Next",
+            "keyCode": "PLUGIN:heos:Next"
+          },
+          {
+            "name": "Previous",
+            "keyCode": "PLUGIN:heos:Previous"
+          },
+          {
+            "name": "VolumeUp",
+            "keyCode": "PLUGIN:heos:VolumeUp"
+          },
+          {
+            "name": "VolumeDown",
+            "keyCode": "PLUGIN:heos:VolumeDown"
+          },
+          {
+            "name": "MuteToggle",
+            "keyCode": "PLUGIN:heos:MuteToggle"
+          },
+          {
+            "name": "MuteOn",
+            "keyCode": "PLUGIN:heos:MuteOn"
+          },
+          {
+            "name": "MuteOff",
+            "keyCode": "PLUGIN:heos:MuteOff"
+          },
+          {
+            "name": "InputHdmiArc",
+            "keyCode": "PLUGIN:heos:InputHdmiArc"
+          },
+          {
+            "name": "InputHdmi1",
+            "keyCode": "PLUGIN:heos:InputHdmi1"
+          },
+          {
+            "name": "InputHdmi2",
+            "keyCode": "PLUGIN:heos:InputHdmi2"
+          },
+          {
+            "name": "InputOptical",
+            "keyCode": "PLUGIN:heos:InputOptical"
+          },
+          {
+            "name": "InputAux",
+            "keyCode": "PLUGIN:heos:InputAux"
+          },
+          {
+            "name": "InputBluetooth",
+            "keyCode": "PLUGIN:heos:InputBluetooth"
+          },
+          {
+            "name": "Preset1",
+            "keyCode": "PLUGIN:heos:Preset1"
+          },
+          {
+            "name": "Preset2",
+            "keyCode": "PLUGIN:heos:Preset2"
+          },
+          {
+            "name": "Preset3",
+            "keyCode": "PLUGIN:heos:Preset3"
+          }
+        ],
+        "optional_commands": [
+          {
+            "name": "RepeatOff",
+            "keyCode": "PLUGIN:heos:RepeatOff"
+          },
+          {
+            "name": "RepeatAll",
+            "keyCode": "PLUGIN:heos:RepeatAll"
+          },
+          {
+            "name": "RepeatOne",
+            "keyCode": "PLUGIN:heos:RepeatOne"
+          },
+          {
+            "name": "ShuffleOn",
+            "keyCode": "PLUGIN:heos:ShuffleOn"
+          },
+          {
+            "name": "ShuffleOff",
+            "keyCode": "PLUGIN:heos:ShuffleOff"
+          },
+          {
+            "name": "InputHdmi3",
+            "keyCode": "PLUGIN:heos:InputHdmi3"
+          },
+          {
+            "name": "InputHdmi4",
+            "keyCode": "PLUGIN:heos:InputHdmi4"
+          },
+          {
+            "name": "InputCoaxial",
+            "keyCode": "PLUGIN:heos:InputCoaxial"
+          },
+          {
+            "name": "Preset4",
+            "keyCode": "PLUGIN:heos:Preset4"
+          },
+          {
+            "name": "Preset5",
+            "keyCode": "PLUGIN:heos:Preset5"
+          },
+          {
+            "name": "Preset6",
+            "keyCode": "PLUGIN:heos:Preset6"
+          },
+          {
+            "name": "Preset7",
+            "keyCode": "PLUGIN:heos:Preset7"
+          },
+          {
+            "name": "Preset8",
+            "keyCode": "PLUGIN:heos:Preset8"
+          },
+          {
+            "name": "Preset9",
+            "keyCode": "PLUGIN:heos:Preset9"
+          },
+          {
+            "name": "Preset10",
+            "keyCode": "PLUGIN:heos:Preset10"
+          },
+          {
+            "name": "GroupAll",
+            "keyCode": "PLUGIN:heos:GroupAll"
+          },
+          {
+            "name": "LeaveGroup",
+            "keyCode": "PLUGIN:heos:LeaveGroup"
+          },
+          {
+            "name": "GroupWithPlayer1",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer1"
+          },
+          {
+            "name": "GroupWithPlayer2",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer2"
+          },
+          {
+            "name": "GroupWithPlayer3",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer3"
+          },
+          {
+            "name": "GroupWithPlayer4",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer4"
+          },
+          {
+            "name": "GroupWithPlayer5",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer5"
+          },
+          {
+            "name": "GroupWithPlayer6",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer6"
+          },
+          {
+            "name": "GroupWithPlayer7",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer7"
+          },
+          {
+            "name": "GroupWithPlayer8",
+            "keyCode": "PLUGIN:heos:GroupWithPlayer8"
+          },
+          {
+            "name": "TraceDump",
+            "keyCode": "PLUGIN:heos:TraceDump"
+          }
+        ]
+      }
     }
   ]
 }
